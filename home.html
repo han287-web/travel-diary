@@ -21,7 +21,8 @@
     h3 {
     font-family: "Gorditas", serif;
     font-weight: 700;
-    font-size: 1.5em;
+    font-size: 2.5em;
+    color: #f1993b;
     }
     
     h4 {
@@ -114,21 +115,38 @@
     
     .section2content {
     margin: 80px auto 20px;
-    height: 725px;
-    background-color: purple;
+/*     background-color: purple; */
     display: grid;
     grid-template-columns: 2fr 1fr;
-    border-radius: 50px;
+/*     border-radius: 35px; */
     text-align: left;
+    align-content: start;   /* rows only take the height they need */
+    gap: 18px;              /* also fixes the boxes touching each other */
+    padding: 0 0 20px;
+    }
+    
+    .section2anim {
+    grid-row: 1 / span 4;   /* stretches the left box down both rows */
     }
     
     .section2textbox {
       background-color: white;
-      border-radius: 50px;
-      padding: 0 20px;
-/*       height: 550px; */
+      border-radius: 35px;
+      padding: 0 20px 20px;
+      margin: 0 0 20px;
     }
     
+    .section2list {
+/*       margin: 20px 0 20px; */
+      background-color: blue;
+      border-radius: 35px;
+      padding: 0 20px;
+    }
+    
+    .section2textbox h3 {      /* or h1, whichever tag you used */
+      margin: 30px 0 12px;        /* no top margin, 12px below: adjust to taste */
+    }
+
   </style>
 </head>
   
@@ -160,29 +178,39 @@
     </div>
     
     <div class="section2content">
-      <div>
-        <!--w3school < -->
-      <video controls width="320" height="240" autoplay loop>
-        <source src="movie.mp4" type="video/mp4">
-        <source src="movie.ogg" type="video/ogg">
-        Your browser does not support the video tag.
-        </video>
+      <div class="section2anim">
+        
       </div>
       <div class="section2textbox">
-        <div>
-          <h2>Yooooohoooo</h2>
+          <h3>Yooohooo</h3>
         <p>
-          I’m Han, a 2nd year GBDA student at UWaterloo. I’m an addict of travelling, whether it is short trips around town, or longer ones like cross country and across the globe. Being an out-of-province student, I want to make the most of my time discover as many places as possible. My family happens to be travel gurus as well and we’re very forunate to make trips many hasn’t done before. Check out our stats as of Nov 2026!
+        I’m Han, a 2nd year GBDA student at UWaterloo. I’m an addict of travelling, whether it is short trips around town, or longer ones like cross country and across the globe. Being an out-of-province student, I want to make the most of my time discover as many places as possible.<br>
+        My family happens to be travel gurus as well and we’re very forunate to make trips many hasn’t done before. Check out our stats as of Nov 2026!
         </p>
-        </div>
-        <div>
-          <p>
+        </div> 
+        <div class="section2textbox">
+          <div class="section2list">
+            <p>
             we jiggle some more here
-          </p>
+          </p> 
+          </div>
+          <div class="section2list">
+            <p>
+            we jiggle some more here
+          </p> 
+          </div>
+          <div class="section2list">
+            <p>
+            we jiggle some more here
+          </p> 
+          </div>
+        
         </div>
+      
       </div>
     </div>
-  </div>
+
+  
 </body>
   
 </html>
