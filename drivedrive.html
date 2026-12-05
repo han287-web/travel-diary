@@ -16,6 +16,7 @@
     h2 {
     font-family: "Spicy Rice", sans-serif;
     font-size: 2.5em; 
+    margin: 0;
     }
     h3 {
     font-family: "Gorditas", serif;
@@ -46,7 +47,6 @@
     font-size: 1.5em;
     color: #ffe6bd; 
     }
-  
     body {
       text-align: center;
       margin: 0 auto;
@@ -57,10 +57,7 @@
     .bg {
       box-sizing: border-box;
       width: 1200px;
-      padding: 0 50px;
-      padding-top: 10px;
-      padding-bottom: 30px;
-      height: 1600px;
+      padding: 20px 0;
       background-color: #f9d2a9;
       margin: 0 auto;
       text-align: center;
@@ -91,12 +88,73 @@
       height: 100px;
     }
   .titlepage {
-    margin: 0 180px;
+    margin: 0 200px;
     padding: 0 20px;
     display: grid;
     align-content: center;
     justify-content: center;
     background-color: blue;
+  }
+  .subhead {
+    background-color: #432505;
+    width: 100%;
+    padding: 10px 0;
+  }
+  .section1content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: purple;
+  }
+  .section1car {
+    background-color: green;
+    margin: 10px 80px;
+/*     padding: 0; */
+  }
+  .section1car img {
+    width: 100%;
+    height: auto;
+    border: 5px solid #432505;
+    box-sizing: border-box; /*w3dschool*/
+  }
+  .section2master {
+  display: flex;
+  flex-direction: column;   /* stack sections vertically */
+  gap: 20px;                /* the only spacing rule you need between sections */
+  }
+  .section2img {
+    width: 100%;
+    height: auto;
+    border: 15px solid #432505;
+    display: block;
+    object-fit: cover;            /* crops slightly instead of squashing */
+    box-sizing: border-box;       /* keeps the 5px border inside the 100% width */
+  }
+  .section2-1 {
+    background-color: blue;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+  }
+  .section2-1content {
+    background-color: green;
+  }
+  .section2-2 {
+    background-color: purple;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+  }
+  .section2-2content {
+    background-color: green;
+  }
+  .section2-3 {
+    background-color: red;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+  }
+  .section2-3content {
+    background-color: green;
   }
 </style>
 </head>
@@ -123,6 +181,83 @@
     <h5>
       All provinces & states I've driven to with my family
     </h5>
+  </div>
+  </div>
+  
+  <div class="subhead">
+  <h2>Our Companions</h2>
+  </div>
+  
+  <div class="bg"> 
+  <div class="section1content">
+  <div class="section1car">
+    <img src="smirk-cat.gif" alt="placeholder for murano">
+    <h4>
+      Nissan Vroom Vroom
+    </h4>
+  </div>
+  <div class="section1car">
+    <img src="smirk-cat.gif" alt="placeholder for r350">
+    <h4>
+      Lexus Vroom Vroom
+    </h4>
+  </div>
+  <div class="section1car">
+    <img src="smirk-cat.gif" alt="placeholder for camry">
+    <h4>
+      Toyota Vroom Vroom
+    </h4>
+  </div>
+  </div>
+  </div>
+  
+  <div class="subhead">
+  <h2>Canada & USA Checkpoints</h2>
+  </div>
+  
+  <div class="bg">
+  <div class="section2master">
+   <div class="section2-1">
+    <div class="section2-1content">
+    <img class="section2img" src="orange-county-real.jpg" alt="placeholder for bc img">
+    </div>
+    <div class="section2-1content">
+      something even banger here
+    </div>
+    </div>
+  
+   <div class="section2-2">
+    <div class="section2-2content">
+      something even banger here
+    </div>
+    <div class="section2-2content">
+    <img class="section2img" src="orange-county-real.jpg" alt="placeholder for on img">
+    </div>
+    </div>
+    
+   <div class="section2-3">
+    <div class="section2-3content">
+    <img class="section2img" style="aspect-ratio: 1/1" src="orange-county-real.jpg" alt="placeholder for sk img">
+    <h4>something bangs bangs</h4>
+    </div>
+    <div class="section2-3content">
+    <img class="section2img" style="aspect-ratio: 1/1" src="orange-county-real.jpg" alt="placeholder for ab img">
+    <h4>something bongs bongs</h4>
+    </div>
+    <div class="section2-3content">
+    <img class="section2img" style="aspect-ratio: 1/1" src="orange-county-real.jpg" alt="placeholder for qb img">
+    <h4>something bengs bengs</h4>
+    </div>
+    </div>
+    
+   <div class="section2-1">
+    <div class="section2-1content">
+     <img class="section2img" src="orange-county-real.jpg" alt="placeholder for bc img">
+    </div>
+    <div class="section2-1content">
+      something even banger here
+    </div>
+    </div>
   </div>
   </div>
   
