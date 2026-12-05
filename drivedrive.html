@@ -1,28 +1,29 @@
 <!DOCTYPE html>
-<html lang=”en-CA”>
+<html lang="en-ca">
 <head>
 <title> Travel Diary: DriveDrive</title>
-<meta charset=”UTF-8”>
-<style>
+<meta charset="UTF-8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Gorditas:wght@400;700&family=Poetsen+One&family=Spicy+Rice&display=swap" rel="stylesheet">
   <style>
-    h1 {
+    h1, h2 {
     font-family: "Spicy Rice", sans-serif;
-    font-size: 3.75em;
-    line-height: 1.2em;
+    font-weight: 400;
     }
-    h2 {
-    font-family: "Spicy Rice", sans-serif;
+    h1 { 
+    font-size: 3.75em;
+    margin: 10px;
+    color: #f1993b;
+    }
+    h2 { 
     font-size: 2.5em; 
-    margin: 0;
+    margin: 0; 
     }
     h3 {
     font-family: "Gorditas", serif;
     font-weight: 700;
     font-size: 2.5em;
-    color: #ffe6bd;
     }
     h4 {
     font-family: "Balsamiq Sans", sans-serif;
@@ -34,12 +35,11 @@
     font-family: "Gorditas", serif;
     font-weight: 400;
     font-size: 2.25em;
-    color: #ffe6bd;
+    margin: 0;
     }
     p {
     font-family: "Balsamiq Sans", sans-serif;
     font-size: 1em;
-    color: #ffe6bd;
     line-height: 1.2em;
     }
     ul li a {
@@ -50,17 +50,19 @@
     body {
       text-align: center;
       margin: 0 auto;
-      background: #f1993c;
+/*       background: #f1993c; */
+      background-color: #C7A888;
       padding: 0;
-      font-size: 20px;
+      font-size: 18px;
+      color: #ffe6bd;
     }
     .bg {
       box-sizing: border-box;
       width: 1200px;
       padding: 20px 0;
-      background-color: #f9d2a9;
       margin: 0 auto;
       text-align: center;
+      background-color: #f9d2a9;
     }
   .leHead {
       height: 100px;
@@ -88,12 +90,12 @@
       height: 100px;
     }
   .titlepage {
-    margin: 0 200px;
-    padding: 0 20px;
+    margin: 20px 200px;
+    padding: 0 40px;
     display: grid;
     align-content: center;
     justify-content: center;
-    background-color: blue;
+/*     background-color: blue; */
   }
   .subhead {
     background-color: #432505;
@@ -104,22 +106,23 @@
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     background-color: purple;
+    padding: 25px 0;
   }
   .section1car {
-    background-color: green;
+/*     background-color: green; */
     margin: 10px 80px;
-/*     padding: 0; */
   }
   .section1car img {
     width: 100%;
     height: auto;
-    border: 5px solid #432505;
+    border: 15px solid #432505;
+    border-radius: 30px;
     box-sizing: border-box; /*w3dschool*/
   }
   .section2master {
   display: flex;
   flex-direction: column;   /* stack sections vertically */
-  gap: 20px;                /* the only spacing rule you need between sections */
+  gap: 20px;
   }
   .section2img {
     width: 100%;
@@ -127,34 +130,26 @@
     border: 15px solid #432505;
     display: block;
     object-fit: cover;            /* crops slightly instead of squashing */
-    box-sizing: border-box;       /* keeps the 5px border inside the 100% width */
+    box-sizing: border-box;       /* keeps the 15px border inside the 100% width */
   }
-  .section2-1 {
+  .section2-1, .section2-2, .section2-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));  /* truly equal columns */
+    gap: 20px;
+  }
+   .section2-1 .section2img, .section2-2 .section2img {
+    height: 425px;
+  }
+  
+  .section2text {
+    padding: 30px;
     background-color: blue;
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 20px;
   }
-  .section2-1content {
+  .section2-1content, .section2-2content, .section2-3content {
     background-color: green;
   }
-  .section2-2 {
-    background-color: purple;
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    gap: 20px;
-  }
-  .section2-2content {
-    background-color: green;
-  }
-  .section2-3 {
-    background-color: red;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 20px;
-  }
-  .section2-3content {
-    background-color: green;
+  .section2-3content p, .section2-3content h5 {
+    padding: 20px 30px;
   }
 </style>
 </head>
@@ -175,11 +170,9 @@
   </div>
   <div class="bg">
     <div class="titlepage">
-    <h1>
-      Where did I go?
-    </h1>
-    <h5>
-      All provinces & states I've driven to with my family
+    <h1>Where did I go?</h1>
+    <h5 style="color: #432505;">
+      All provinces &amp; states I've driven to with my family
     </h5>
   </div>
   </div>
@@ -212,25 +205,32 @@
   </div>
   
   <div class="subhead">
-  <h2>Canada & USA Checkpoints</h2>
+  <h2>Canada &amp; USA Checkpoints</h2>
   </div>
   
   <div class="bg">
   <div class="section2master">
    <div class="section2-1">
-    <div class="section2-1content">
+    <div class="section2-1content" style="grid-column: span 2;">
     <img class="section2img" src="orange-county-real.jpg" alt="placeholder for bc img">
     </div>
-    <div class="section2-1content">
-      something even banger here
+    <div class="section2text">
+      <h5>British Columbia</h5>
+      <p>
+      Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie 
+      </p>
     </div>
     </div>
+
   
    <div class="section2-2">
-    <div class="section2-2content">
-      something even banger here
+    <div class="section2text">
+      <h5>Ontario</h5>
+      <p>
+      Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie 
+      </p>
     </div>
-    <div class="section2-2content">
+    <div class="section2-2content" style="grid-column: span 2;">
     <img class="section2img" src="orange-county-real.jpg" alt="placeholder for on img">
     </div>
     </div>
@@ -238,24 +238,34 @@
    <div class="section2-3">
     <div class="section2-3content">
     <img class="section2img" style="aspect-ratio: 1/1" src="orange-county-real.jpg" alt="placeholder for sk img">
-    <h4>something bangs bangs</h4>
+    <h5>Saskatchewan</h5>
+      <p>
+        imagine i have something ready here rn im just writing gibberish its 415am at the time im writing this im running on one coke and a dream too so this might be my alter ego typing idek
+      </p>
     </div>
     <div class="section2-3content">
     <img class="section2img" style="aspect-ratio: 1/1" src="orange-county-real.jpg" alt="placeholder for ab img">
-    <h4>something bongs bongs</h4>
+    <h5>Alberta</h5>
+      <p>
+        imagine i have something ready here rn im just writing gibberish its 415am at the time im writing this im running on one coke and a dream too so this might be my alter ego typing idek
+      </p>
     </div>
     <div class="section2-3content">
     <img class="section2img" style="aspect-ratio: 1/1" src="orange-county-real.jpg" alt="placeholder for qb img">
-    <h4>something bengs bengs</h4>
+    <h5>Quebec</h5>
+      <p>
+        imagine i have something ready here rn im just writing gibberish its 415am at the time im writing this im running on one coke and a dream too so this might be my alter ego typing idek
+      </p>
     </div>
     </div>
     
    <div class="section2-1">
-    <div class="section2-1content">
+    <div class="section2-1content" style="grid-column: span 2;">
      <img class="section2img" src="orange-county-real.jpg" alt="placeholder for bc img">
     </div>
-    <div class="section2-1content">
-      something even banger here
+    <div class="section2text">
+    <h1>Testing font load h1</h1>
+    <h2>Testing font load h2</h2>
     </div>
     </div>
   </div>
