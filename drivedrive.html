@@ -23,18 +23,19 @@
     h3 {
     font-family: "Gorditas", serif;
     font-weight: 700;
-    font-size: 2.5em;
+    font-size: 2.25em;
+    margin: 0;
     }
     h4 {
     font-family: "Balsamiq Sans", sans-serif;
     font-size: 1.5em;
     font-weight: 700;
-    color: #f1993b;
+    color: black;
     }
     h5 {
     font-family: "Gorditas", serif;
     font-weight: 400;
-    font-size: 2.25em;
+    font-size: 2em;
     margin: 0;
     }
     p {
@@ -59,7 +60,7 @@
     .bg {
       box-sizing: border-box;
       width: 1200px;
-      padding: 20px 0;
+      padding: 20px;
       margin: 0 auto;
       text-align: center;
       background-color: #f9d2a9;
@@ -79,19 +80,20 @@
       list-style: none;
       gap: 80px; /* from w3school */
     }
-    .leHead li a {
+    .leHead a {
       text-decoration: none;
     }
-    .leHead ul li a:hover {
-      color: green;
+    .leHead a:hover {
+      color: #f1993b;
+      text-decoration: underline wavy; /*w3school*/
     }
     .leHead img {
       width: auto;
       height: 100px;
     }
   .titlepage {
-    margin: 20px 200px;
-    padding: 0 40px;
+    margin: 0 200px 20px;
+    padding: 0 80px;
     display: grid;
     align-content: center;
     justify-content: center;
@@ -105,8 +107,7 @@
   .section1content {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    background-color: purple;
-    padding: 25px 0;
+/*     background-color: purple; */
   }
   .section1car {
 /*     background-color: green; */
@@ -143,10 +144,10 @@
   
   .section2text {
     padding: 30px;
-    background-color: blue;
+    background-color: #432505;
   }
   .section2-1content, .section2-2content, .section2-3content {
-    background-color: green;
+    background-color: #432505;
   }
   .section2-3content p, .section2-3content h5 {
     padding: 20px 30px;
@@ -170,10 +171,10 @@
   </div>
   <div class="bg">
     <div class="titlepage">
-    <h1>Where did I go?</h1>
-    <h5 style="color: #432505;">
+    <h1 style="color: #432505;">Where did I go?</h1>
+    <h3 style="color: #f1993b;">
       All provinces &amp; states I've driven to with my family
-    </h5>
+    </h3>
   </div>
   </div>
   
@@ -181,7 +182,7 @@
   <h2>Our Companions</h2>
   </div>
   
-  <div class="bg"> 
+  <div class="bg" style="background-color: #c69c6d;"> 
   <div class="section1content">
   <div class="section1car">
     <img src="smirk-cat.gif" alt="placeholder for murano">
