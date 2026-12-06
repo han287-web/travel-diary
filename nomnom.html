@@ -1,1 +1,287 @@
-yessir
+<!DOCTYPE html>
+<html lang="en-ca">
+  <head>
+    <title> Travel Diary: DriveDrive</title>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Gorditas:wght@400;700&family=Poetsen+One&family=Spicy+Rice&display=swap" rel="stylesheet">
+    <style>
+      h1,
+      h2 {
+        font-family: "Spicy Rice", sans-serif;
+        font-weight: 400;
+      }
+
+      h1 {
+        font-size: 3.75em;
+        margin: 10px;
+        color: #f1993b;
+      }
+
+      h2 {
+        font-size: 2.5em;
+        margin: 0;
+      }
+
+      h3 {
+        font-family: "Gorditas", serif;
+        font-weight: 700;
+        font-size: 2.25em;
+        margin: 0;
+      }
+
+      h4 {
+        font-family: "Balsamiq Sans", sans-serif;
+        font-size: 1.5em;
+        font-weight: 700;
+        color: black;
+      }
+
+      h5 {
+        font-family: "Gorditas", serif;
+        font-weight: 400;
+        font-size: 2em;
+        margin: 0;
+      }
+
+      p {
+        font-family: "Balsamiq Sans", sans-serif;
+        font-size: 1em;
+        line-height: 1.2em;
+      }
+
+      ul li a {
+        font-family: "Gorditas", serif;
+        font-size: 1.5em;
+        color: #ffe6bd;
+      }
+
+      body {
+        text-align: center;
+        margin: 0 auto;
+        /*       background: #f1993c; */
+        background-color: #C7A888;
+        padding: 0;
+        font-size: 18px;
+        color: #ffe6bd;
+      }
+
+      .bg {
+        box-sizing: border-box;
+        width: 1200px;
+        padding: 20px;
+        margin: 0 auto;
+        text-align: center;
+        background-color: #f9d2a9;
+      }
+
+      .leHead {
+        height: 100px;
+        background-color: #432505;
+        display: grid;
+        grid-template-columns: 30% 70%;
+        align-items: center;
+        padding: 0 20px;
+        text-align: center;
+      }
+
+      .leHead ul {
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        gap: 80px;
+        /* from w3school */
+      }
+
+      .leHead a {
+        text-decoration: none;
+      }
+
+      .leHead a:hover {
+        color: #f1993b;
+        text-decoration: underline wavy;
+        /*w3school*/
+      }
+
+      .leHead img {
+        width: auto;
+        height: 100px;
+      }
+
+      .titlepage {
+        margin: 0 200px 20px;
+        padding: 0 30px;
+        display: grid;
+        align-content: center;
+        justify-content: center;
+        /*     background-color: blue; */
+      }
+
+      .subhead {
+        background-color: #432505;
+        width: 100%;
+        padding: 15px 0;
+        border: solid #a9d0f9;
+        border-width: 5px 0;
+      }
+
+      .menulayout {
+/*         background-color: green; */
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        /* truly equal columns */
+        gap: 20px 40px;
+        padding: 0 20px;
+      }
+
+      .menulayoutdesc {
+        grid-column: span 2;
+        border-radius: 30px;
+        background-color: #ffe6bd;
+        padding: 20px 30px;
+        margin: 30px 0;
+        border: 5px solid #432505; 
+      }
+      
+      .menulayoutdesc p {
+        color: black;
+        margin: 10px 0;
+      }
+
+      .menulayoutdesc h5 {
+        font-weight: 700px;
+        color: black;
+      }
+
+      .menulayoutimg {
+        width: 60%;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+        background-color: black;
+        align-content: center;
+        margin: auto;
+        position: relative;
+      }
+
+      .menulayoutimg img {
+        width: 95%;
+        height: auto;
+        transform: translate(-50%, -50%);
+        /* centers the image on the circle */
+        position: absolute;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="leHead">
+      <div>
+        <a href="home.html">
+          <img src="smirk-cat.gif" alt="logo placeholder">
+        </a>
+      </div>
+      <nav>
+        <ul>
+          <li> <a href="drivedrive.html"> Drivedrive </a></li>
+          <li> <a href="nomnom.html"> Nomnom </a></li>
+          <li> <a href="jammings.html"> Jammings </a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="bg">
+      <div class="titlepage">
+        <h1 style="color: #432505;">QuickBites Go-To Spots</h1>
+        <h3 style="color: #f1993b;">
+          Convenience, car-friendly,<br> bang-for-the-buck!
+        </h3>
+      </div>
+    </div>
+
+    <div class="subhead">
+      <h2>Fast Foods</h2>
+    </div>
+
+    <div class="bg" style="background-color: #c69c6d;">
+      <div class="menulayout">
+        <div class="menulayoutdesc" style="text-align: left;">
+          <h5> McDondalds </h5>
+          <p>
+           Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut 
+          </p>
+        </div>
+        <div class="menulayoutimg">
+          <img src="awcpoy3.png" alt="placeholder">
+        </div>
+
+        <div class="menulayoutimg">
+          <img src="smirk-cat.gif" alt="placeholder">
+        </div>
+        <div class="menulayoutdesc" style="text-align: right;">
+          <h5> Popeyes </h5>
+          <p>
+           Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut 
+          </p>
+        </div>
+
+        <div class="menulayoutdesc" style="text-align: left;">
+          <h5> Wingstop </h5>
+          <p>
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut 
+          </p>
+        </div>
+        <div class="menulayoutimg">
+          <img src="awcpoy3.png" alt="placeholder">
+        </div>
+      </div>
+    </div>
+
+    <div class="subhead">
+      <h2>Coffee &amp; Drinks</h2>
+    </div>
+
+    <div class="bg">
+      <div class="menulayout">
+
+        <div class="menulayoutimg">
+          <img src="smirk-cat.gif" alt="placeholder">
+        </div>
+        <div class="menulayoutdesc" style="text-align: right;">
+          <h5> Starbucks </h5>
+          <p>
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut 
+          </p>
+        </div>
+
+        <div class="menulayoutdesc" style="text-align: left;">
+          <h5> Tim Hortons </h5>
+          <p>
+           Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut 
+          </p>
+        </div>
+        <div class="menulayoutimg">
+          <img src="awcpoy3.png" alt="placeholder">
+        </div>
+
+        <div class="menulayoutimg">
+          <img src="smirk-cat.gif" alt="placeholder">
+        </div>
+        <div class="menulayoutdesc" style="text-align: right;">
+          <h5> Gas Station Stores </h5>
+          <p>
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut 
+          </p>
+        </div>
+
+
+
+
+
+
+
+      </div>
+    </div>
+
+  </body>
+</html>
