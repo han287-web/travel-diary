@@ -1,280 +1,324 @@
 <!DOCTYPE html>
 <html lang="en-ca">
-<head>
-<title> Travel Diary: DriveDrive</title>
-<meta charset="UTF-8">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Gorditas:wght@400;700&family=Poetsen+One&family=Spicy+Rice&display=swap" rel="stylesheet">
-  <style>
-    h1, h2 {
-    font-family: "Spicy Rice", sans-serif;
-    font-weight: 400;
-    }
-    h1 { 
-    font-size: 3.75em;
-    margin: 10px;
-/*     color: #f1993b; */
-    }
-    h2 { 
-    font-size: 2.5em; 
-    margin: 0; 
-    }
-    h3 {
-    font-family: "Gorditas", serif;
-    font-weight: 700;
-    font-size: 2.25em;
-    margin: 0;
-    }
-    h4 {
-    font-family: "Balsamiq Sans", sans-serif;
-    font-size: 1.5em;
-    font-weight: 700;
-    color: black;
-    }
-    h5 {
-    font-family: "Gorditas", serif;
-    font-weight: 400;
-    font-size: 2em;
-    margin: 0;
-    }
-    p {
-    font-family: "Balsamiq Sans", sans-serif;
-    font-size: 1em;
-    line-height: 1.2em;
-    }
-    ul li a {
-    font-family: "Gorditas", serif;
-    font-size: 1.5em;
-    color: #ffe6bd; 
-    }
-    body {
-      text-align: center;
-      margin: 0 auto;
-/*       background: #f1993c; */
-      background-color: #C7A888;
-      padding: 0;
-      font-size: 18px;
-      color: #ffe6bd;
-    }
-    .bg {
-      box-sizing: border-box;
-      width: 1200px;
-      padding: 20px;
-      margin: 0 auto;
-      text-align: center;
-      background-color: #f9d2a9;
-    }
-  .leHead {
-      height: 100px;
-      background-color: #432505;
-      display: grid;
-      grid-template-columns: 30% 70%;
-      align-items: center;
-      padding: 0 20px;
-      text-align: center;
-    }
-    .leHead ul {
-      display: flex;
-      justify-content: center;  
-      list-style: none;
-      gap: 80px; /* from w3school */
-    }
-    .leHead a {
-      text-decoration: none;
-    }
-    .leHead a:hover {
-      color: #f1993b;
-      text-decoration: underline wavy; /*w3school*/
-    }
-    .leHead img {
-      width: auto;
-      height: 100px;
-    }
-  .titlepage {
-    margin: 0 200px 20px;
-    padding: 0 30px;
-    display: grid;
-    align-content: center;
-    justify-content: center;
-/*     background-color: blue; */
-    color: #432505;
-  }
-  .subhead {
-        background-color: #432505;
-        width: 1200px;
-        padding: 15px 0;
-        border: solid #a9d0f9;
-        border-width: 5px 0;
-    margin: 0 auto;
+  <head>
+    <title> Travel Diary: DriveDrive</title>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Gorditas:wght@400;700&family=Poetsen+One&family=Spicy+Rice&display=swap" rel="stylesheet">
+    <style>
+      h1,
+      h2 {
+        font-family: "Spicy Rice", sans-serif;
+        font-weight: 400;
       }
-  .section1content {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-/*     background-color: purple; */
-  }
-  .section1car {
-/*     background-color: green; */
-    margin: 10px 80px;
-  }
-  .section1car img {
-    width: 100%;
-    height: auto;
-    border: 15px solid #432505;
-    border-radius: 30px;
-    box-sizing: border-box; /*w3dschool*/
-  }
-  .section2master {
-  display: flex;
-  flex-direction: column;   /* stack sections vertically */
-  gap: 20px;
-  }
-  .section2img {
-    width: 100%;
-    height: auto;
-    border: 15px solid #432505;
-    display: block;
-    object-fit: cover;            /* crops slightly instead of squashing */
-    box-sizing: border-box;       /* keeps the 15px border inside the 100% width */
-  }
-  .section2-1, .section2-2, .section2-3 {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));  /* truly equal columns */
-    gap: 20px;
-  }
-   .section2-1 .section2img, .section2-2 .section2img {
-    height: 425px;
-  }
-  
-  .section2text {
-    padding: 30px;
-    background-color: #432505;
-  }
-  .section2-1content, .section2-2content, .section2-3content {
-    background-color: #432505;
-  }
-  .section2-3content p, .section2-3content h5 {
-    padding: 20px 30px;
-  }
-</style>
-</head>
-  
-<body>
+
+      h1 {
+        font-size: 3.75em;
+        margin: 10px;
+        /*     color: #f1993b; */
+      }
+
+      h2 {
+        font-size: 2.5em;
+        margin: 0;
+      }
+
+      h3 {
+        font-family: "Gorditas", serif;
+        font-weight: 700;
+        font-size: 2.25em;
+        margin: 0;
+      }
+
+      h4 {
+        font-family: "Balsamiq Sans", sans-serif;
+        font-size: 1.5em;
+        font-weight: 700;
+        color: black;
+      }
+
+      h5 {
+        font-family: "Gorditas", serif;
+        font-weight: 400;
+        font-size: 2em;
+        margin: 0;
+      }
+
+      p {
+        font-family: "Balsamiq Sans", sans-serif;
+        font-size: 1em;
+        line-height: 1.2em;
+      }
+
+      ul li a {
+        font-family: "Gorditas", serif;
+        font-size: 1.5em;
+        color: #ffe6bd;
+      }
+
+      body {
+        text-align: center;
+        margin: 0 auto;
+        background: #c69c6d;
+        padding: 0;
+        font-size: 18px;
+        color: #ffe6bd;
+        background-color: #f9d2a9;
+      }
+
+      .bg {
+        box-sizing: border-box;
+        width: 1200px;
+        padding: 20px;
+        margin: 0 auto;
+        text-align: center;
+        background-color: #f9d2a9;
+        /*         background-color: #c69c6d; */
+
+      }
+
+      .leHead {
+        height: 100px;
+        background-color: #432505;
+        display: grid;
+        grid-template-columns: 30% 70%;
+        align-items: center;
+        padding: 0 20px;
+        text-align: center;
+      }
+
+      .leHead ul {
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        gap: 80px;
+        /* from w3school */
+      }
+
+      .leHead a {
+        text-decoration: none;
+      }
+
+      .leHead a:hover {
+        color: #f1993b;
+        text-decoration: underline wavy;
+        /*w3school*/
+      }
+
+      .leHead img {
+        width: auto;
+        height: 100px;
+      }
+
+      .titlepage {
+        width: 100%;
+        padding: 40px 0;
+        display: grid;
+        align-content: center;
+        justify-content: center;
+        background-color: #f9d2a9;
+        /*      background-color: blue; */
+        color: #432505;
+      }
+
+      .subhead {
+        background-color: #432505;
+        width: 100%;
+        padding: 15px 0;
+        border: double #a9d0f9;
+        border-width: 10px 0;
+        color: #ffe6bd;
+      }
+
+      .section1content {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        /*     background-color: purple; */
+      }
+
+      .section1car {
+        /*     background-color: green; */
+        margin: 10px 80px;
+      }
+
+      .section1car img {
+        width: 100%;
+        height: auto;
+        border: 15px solid #432505;
+        border-radius: 30px;
+        box-sizing: border-box;
+        /*w3dschool*/
+      }
+
+      .section2master {
+        display: flex;
+        flex-direction: column;
+        /* stack sections vertically */
+        gap: 20px;
+      }
+
+      .section2img {
+        width: 100%;
+        height: auto;
+        border: 15px solid #432505;
+        display: block;
+        object-fit: cover;
+        /* crops slightly instead of squashing */
+        box-sizing: border-box;
+        /* keeps the 15px border inside the 100% width */
+      }
+
+      .section2-1,
+      .section2-2,
+      .section2-3 {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        /* truly equal columns */
+        gap: 20px;
+      }
+
+      .section2-1 .section2img,
+      .section2-2 .section2img {
+        height: 425px;
+      }
+
+      .section2text {
+        padding: 30px;
+        background-color: #432505;
+      }
+
+      .section2-1content,
+      .section2-2content,
+      .section2-3content {
+        background-color: #432505;
+      }
+
+      .section2-3content p,
+      .section2-3content h5 {
+        padding: 20px 30px;
+      }
+    </style>
+  </head>
+
+  <body>
     <div class="leHead">
-    <div>
-      <a href="home.html">
-      <img src="smirk-cat.gif" alt="logo placeholder">
+      <div>
+        <a href="home.html">
+          <img src="smirk-cat.gif" alt="logo placeholder">
         </a>
-    </div>
-    <nav>
-    <ul>
-      <li> <a href="drivedrive.html"> Drivedrive </a></li>
-      <li> <a href="nomnom.html"> Nomnom </a></li>
-      <li> <a href="jammings.html"> Jammings </a></li>
-     </ul></nav>
-  </div>
-  <div class="bg">
-    <div class="titlepage">
-    <h1>Where did I go?</h1>
-    <h3>
-      All provinces &amp; states I've driven to with my family
-    </h3>
-  </div>
-  </div>
-  
-  <div class="subhead">
-  <h2>Our Companions</h2>
-  </div>
-  
-  <div class="bg" style="background-color: #c69c6d;"> 
-  <div class="section1content">
-  <div class="section1car">
-    <img src="smirk-cat.gif" alt="placeholder for murano">
-    <h4>
-      Nissan Vroom Vroom
-    </h4>
-  </div>
-  <div class="section1car">
-    <img src="smirk-cat.gif" alt="placeholder for r350">
-    <h4>
-      Lexus Vroom Vroom
-    </h4>
-  </div>
-  <div class="section1car">
-    <img src="smirk-cat.gif" alt="placeholder for camry">
-    <h4>
-      Toyota Vroom Vroom
-    </h4>
-  </div>
-  </div>
-  </div>
-  
-  <div class="subhead">
-  <h2>Canada &amp; USA Checkpoints</h2>
-  </div>
-  
-  <div class="bg">
-  <div class="section2master">
-   <div class="section2-1">
-    <div class="section2-1content" style="grid-column: span 2;">
-    <img class="section2img" src="orange-county-real.jpg" alt="placeholder for bc img">
-    </div>
-    <div class="section2text">
-      <h5>British Columbia</h5>
-      <p>
-      Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie 
-      </p>
-    </div>
+      </div>
+      <nav>
+        <ul>
+          <li> <a href="drivedrive.html"> Drivedrive </a></li>
+          <li> <a href="nomnom.html"> Nomnom </a></li>
+          <li> <a href="jammings.html"> Jammings </a></li>
+        </ul>
+      </nav>
     </div>
 
-  
-   <div class="section2-2">
-    <div class="section2text">
-      <h5>Ontario</h5>
-      <p>
-      Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie 
-      </p>
+    <div class="titlepage">
+      <h1>Where did I go?</h1>
+      <h3>
+        All provinces &amp; states <br>
+        I've driven to with my family
+      </h3>
     </div>
-    <div class="section2-2content" style="grid-column: span 2;">
-    <img class="section2img" src="orange-county-real.jpg" alt="placeholder for on img">
+
+
+    <div class="subhead">
+      <h2>Our Companions</h2>
     </div>
+
+    <div class="bg" style="background-color: #c69c6d;">
+      <div class="section1content">
+        <div class="section1car">
+          <img src="smirk-cat.gif" alt="placeholder for murano">
+          <h4>
+            Nissan Vroom Vroom
+          </h4>
+        </div>
+        <div class="section1car">
+          <img src="smirk-cat.gif" alt="placeholder for r350">
+          <h4>
+            Lexus Vroom Vroom
+          </h4>
+        </div>
+        <div class="section1car">
+          <img src="smirk-cat.gif" alt="placeholder for camry">
+          <h4>
+            Toyota Vroom Vroom
+          </h4>
+        </div>
+      </div>
     </div>
-    
-   <div class="section2-3">
-    <div class="section2-3content">
-    <img class="section2img" style="aspect-ratio: 1/1" src="orange-county-real.jpg" alt="placeholder for sk img">
-    <h5>Saskatchewan</h5>
-      <p>
-        imagine i have something ready here rn im just writing gibberish its 415am at the time im writing this im running on one coke and a dream too so this might be my alter ego typing idek
-      </p>
+
+    <div class="subhead">
+      <h2>Canada &amp; USA Checkpoints</h2>
     </div>
-    <div class="section2-3content">
-    <img class="section2img" style="aspect-ratio: 1/1" src="orange-county-real.jpg" alt="placeholder for ab img">
-    <h5>Alberta</h5>
-      <p>
-        imagine i have something ready here rn im just writing gibberish its 415am at the time im writing this im running on one coke and a dream too so this might be my alter ego typing idek
-      </p>
+
+    <div class="bg">
+      <div class="section2master">
+        <div class="section2-1">
+          <div class="section2-1content" style="grid-column: span 2;">
+            <img class="section2img" src="orange-county-real.jpg" alt="placeholder for bc img">
+          </div>
+          <div class="section2text">
+            <h5>British Columbia</h5>
+            <p>
+              Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie
+            </p>
+          </div>
+        </div>
+
+
+        <div class="section2-2">
+          <div class="section2text">
+            <h5>Ontario</h5>
+            <p>
+              Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie
+            </p>
+          </div>
+          <div class="section2-2content" style="grid-column: span 2;">
+            <img class="section2img" src="orange-county-real.jpg" alt="placeholder for on img">
+          </div>
+        </div>
+
+        <div class="section2-3">
+          <div class="section2-3content">
+            <img class="section2img" style="aspect-ratio: 1/1" src="orange-county-real.jpg" alt="placeholder for sk img">
+            <h5>Saskatchewan</h5>
+            <p>
+              imagine i have something ready here rn im just writing gibberish its 415am at the time im writing this im running on one coke and a dream too so this might be my alter ego typing idek
+            </p>
+          </div>
+          <div class="section2-3content">
+            <img class="section2img" style="aspect-ratio: 1/1" src="orange-county-real.jpg" alt="placeholder for ab img">
+            <h5>Alberta</h5>
+            <p>
+              imagine i have something ready here rn im just writing gibberish its 415am at the time im writing this im running on one coke and a dream too so this might be my alter ego typing idek
+            </p>
+          </div>
+          <div class="section2-3content">
+            <img class="section2img" style="aspect-ratio: 1/1" src="orange-county-real.jpg" alt="placeholder for qb img">
+            <h5>Quebec</h5>
+            <p>
+              imagine i have something ready here rn im just writing gibberish its 415am at the time im writing this im running on one coke and a dream too so this might be my alter ego typing idek
+            </p>
+          </div>
+        </div>
+
+        <div class="section2-1">
+          <div class="section2-1content" style="grid-column: span 2;">
+            <img class="section2img" src="orange-county-real.jpg" alt="placeholder for bc img">
+          </div>
+          <div class="section2text">
+            <h1>Testing font load h1</h1>
+            <h2>Testing font load h2</h2>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="section2-3content">
-    <img class="section2img" style="aspect-ratio: 1/1" src="orange-county-real.jpg" alt="placeholder for qb img">
-    <h5>Quebec</h5>
-      <p>
-        imagine i have something ready here rn im just writing gibberish its 415am at the time im writing this im running on one coke and a dream too so this might be my alter ego typing idek
-      </p>
-    </div>
-    </div>
-    
-   <div class="section2-1">
-    <div class="section2-1content" style="grid-column: span 2;">
-     <img class="section2img" src="orange-county-real.jpg" alt="placeholder for bc img">
-    </div>
-    <div class="section2text">
-    <h1>Testing font load h1</h1>
-    <h2>Testing font load h2</h2>
-    </div>
-    </div>
-  </div>
-  </div>
-  
+
   </body>
 </html>

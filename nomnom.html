@@ -6,6 +6,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Gorditas:wght@400;700&family=Poetsen+One&family=Spicy+Rice&display=swap" rel="stylesheet">
+    <!--     star rating from w3school -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
       h1,
       h2 {
@@ -60,11 +62,12 @@
       body {
         text-align: center;
         margin: 0 auto;
-        /*       background: #f1993c; */
-        background-color: #C7A888;
+        background: #c69c6d;
+        /*         background-color: #C7A888; */
         padding: 0;
         font-size: 18px;
         color: #ffe6bd;
+/*         background-color: #f9d2a9; */
       }
 
       .bg {
@@ -73,7 +76,9 @@
         padding: 20px;
         margin: 0 auto;
         text-align: center;
-        background-color: #f9d2a9;
+/*         background-color: #f9d2a9; */
+        background-color: #c69c6d;
+
       }
 
       .leHead {
@@ -110,28 +115,31 @@
       }
 
       .titlepage {
-        margin: 0 200px 20px;
-        padding: 0 30px;
+        width: 100%;
+        padding: 40px 0;
         display: grid;
         align-content: center;
         justify-content: center;
-        /*     background-color: blue; */
+        background-color: #f9d2a9;
+/*         background-color: blue; */
+        color: #432505
       }
 
       .subhead {
         background-color: #432505;
         width: 100%;
         padding: 15px 0;
-        border: solid #a9d0f9;
-        border-width: 5px 0;
+        border: double #a9d0f9;
+        border-width: 10px 0;
+        color: #ffe6bd;
       }
 
       .menulayout {
-/*         background-color: green; */
+        /*         background-color: green; */
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
         /* truly equal columns */
-        gap: 20px 40px;
+        gap: 10px;
         padding: 0 20px;
       }
 
@@ -141,9 +149,9 @@
         background-color: #ffe6bd;
         padding: 20px 30px;
         margin: 30px 0;
-        border: 5px solid #432505; 
+        border: 5px solid #432505;
       }
-      
+
       .menulayoutdesc p {
         color: black;
         margin: 10px 0;
@@ -151,17 +159,43 @@
 
       .menulayoutdesc h5 {
         font-weight: 700px;
-        color: black;
+        color: #432505;
+        display: flex;
+      }
+
+      .checked {
+        color: #5394e2;
+      }
+
+      /*       claude */
+      .checkedhalf {
+        background: linear-gradient(90deg, #5394e2 50%, #432505 50%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        /* lets the gradient show through */
+      }
+
+      .starsl {
+        margin-left: auto;
+        /* absorbs all free space, so the stars sit at the right edge */
+      }
+
+      .starsr {
+        margin-right: auto;
+        /* absorbs all free space, so the stars sit at the right edge */
       }
 
       .menulayoutimg {
         width: 60%;
         aspect-ratio: 1/1;
         border-radius: 50%;
-        background-color: black;
+        background-color: #432505;
         align-content: center;
         margin: auto;
         position: relative;
+        border: 7.5px double #a9d0f9;
+/*         border-width: 10px 0; */
       }
 
       .menulayoutimg img {
@@ -190,25 +224,31 @@
       </nav>
     </div>
 
-    <div class="bg">
       <div class="titlepage">
         <h1 style="color: #432505;">QuickBites Go-To Spots</h1>
-        <h3 style="color: #f1993b;">
+        <h3 style="color: #432505;">
           Convenience, car-friendly,<br> bang-for-the-buck!
         </h3>
       </div>
-    </div>
 
     <div class="subhead">
       <h2>Fast Foods</h2>
     </div>
 
-    <div class="bg" style="background-color: #c69c6d;">
+    <div class="bg">
       <div class="menulayout">
         <div class="menulayoutdesc" style="text-align: left;">
-          <h5> McDondalds </h5>
+          <h5> McDonalds
+            <span class="starsl">
+              <i class="fa fa-star checked"></i>
+              <i class="fa fa-star checked"></i>
+              <i class="fa fa-star checked"></i>
+              <i class="fa fa-star checked"></i>
+              <i class="fa fa-star checked"></i>
+            </span>
+          </h5>
           <p>
-           Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut 
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut
           </p>
         </div>
         <div class="menulayoutimg">
@@ -219,16 +259,34 @@
           <img src="smirk-cat.gif" alt="placeholder">
         </div>
         <div class="menulayoutdesc" style="text-align: right;">
-          <h5> Popeyes </h5>
+          <h5>
+            <span class="starsr">
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star"></span>
+              <span class="fa fa-star"></span>
+            </span>
+            A&ampW
+          </h5>
           <p>
-           Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut 
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut
           </p>
         </div>
 
         <div class="menulayoutdesc" style="text-align: left;">
-          <h5> Wingstop </h5>
+          <h5>
+            Wingstop
+            <span class="starsl">
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star"></span>
+            </span>
+          </h5>
           <p>
-            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut 
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut
           </p>
         </div>
         <div class="menulayoutimg">
@@ -248,16 +306,33 @@
           <img src="smirk-cat.gif" alt="placeholder">
         </div>
         <div class="menulayoutdesc" style="text-align: right;">
-          <h5> Starbucks </h5>
+          <h5>
+            <span class="starsr">
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checkedhalf"></span>
+              <span class="fa fa-star"></span>
+            </span>
+            Starbucks
+          </h5>
           <p>
-            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut 
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut
           </p>
         </div>
 
         <div class="menulayoutdesc" style="text-align: left;">
-          <h5> Tim Hortons </h5>
+          <h5> Tim Hortons
+            <span class="starsl">
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checkedhalf"></span>
+              <span class="fa fa-star"></span>
+              <span class="fa fa-star"></span>
+            </span>
+          </h5>
           <p>
-           Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut 
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut
           </p>
         </div>
         <div class="menulayoutimg">
@@ -268,20 +343,21 @@
           <img src="smirk-cat.gif" alt="placeholder">
         </div>
         <div class="menulayoutdesc" style="text-align: right;">
-          <h5> Gas Station Stores </h5>
+          <h5>
+            <span class="starsr">
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checkedhalf"></span>
+            </span>
+            Gas Station Stores
+          </h5>
           <p>
-            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut 
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut
           </p>
         </div>
-
-
-
-
-
-
-
       </div>
     </div>
-
   </body>
 </html>

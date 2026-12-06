@@ -1,215 +1,279 @@
 <!DOCTYPE html>
-<html lang="en-CA">
-<head>
-  <title>Hammer's Travel Diary</title>
-  <meta charset="UTF-8">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Gorditas:wght@400;700&family=Poetsen+One&family=Spicy+Rice&display=swap" rel="stylesheet">
-  <style>
-    h1, h2 {
-    font-family: "Spicy Rice", sans-serif;
-    font-weight: 400;
-    }
-    h1 { 
-    font-size: 3.75em;
-    margin: 10px;
-    color: #f1993b;
-    }
-    h2 { 
-    font-size: 2.5em; 
-    margin: 0; 
-    }
-    h3 {
-    font-family: "Gorditas", serif;
-    font-weight: 700;
-    font-size: 2.5em;
-    }
-    h4 {
-    font-family: "Balsamiq Sans", sans-serif;
-    font-size: 1.5em;
-    font-weight: 700;
-    color: #f1993b;
-    }
-    h5 {
-    font-family: "Gorditas", serif;
-    font-weight: 400;
-    font-size: 2.25em;
-    margin: 0;
-    }
-    p {
-    font-family: "Balsamiq Sans", sans-serif;
-    font-size: 1em;
-    line-height: 1.2em;
-    }
-    ul li {
-    font-family: "Gorditas", serif;
-    font-size: 1.5em;
-    color: #ffe6bd; 
-    }
-    a {
-      text-decoration: none;
-      color: #432505 ;
-    }
-    .leHead a {
-      text-decoration: none;
-      color: #ffe6bd;
-    }
-    a:hover {
-      color: #f1993b;
-      text-decoration: underline wavy; /*w3school*/
-    }
-    body {
-      text-align: center;
-      margin: 0 auto;
-/*       background: #f1993c; */
-      background-color: #C7A888;
-      padding: 0;
-      font-size: 18px;
-      color: #ffe6bd;
-    }
-    .bg {
-      box-sizing: border-box;
-      width: 1200px;
-      padding: 20px 0;
-      margin: 0 auto;
-      text-align: center;
-      background-color: #f9d2a9;
-    }
-    .leHead {
-      height: 100px;
-      background-color: #432505;
-      display: grid;
-      grid-template-columns: 30% 70%;
-      align-items: center;
-      padding: 0 20px;
-      text-align: center;
-    }
-    .leHead ul {
-      display: flex;
-      justify-content: center;  
-      list-style: none;
-      gap: 80px; /* from w3school */
-    }
-    
-    .leHead img {
-      width: auto;
-      height: 100px;
-    }
-    
-    .section1content {
-      background-color: blue;
-      height: 600px;
-      border-radius: 50px;
-      text-align: center;
-      padding: 30px;
-      margin: 20px;
-    }
- 
-    .section2content {
-    margin: 80px 20px 20px;
-/*     background-color: purple; */
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    text-align: left;
-    align-content: start;   /* rows only take the height they need */
-    gap: 18px;             /* also fixes the boxes touching each other */
-    }
-    
-    .section2anim {
-    grid-row: 1 / span 2;   /* stretches the left box down both rows */
-/*     align-content: center; */
-    }
-    
-    .section2anim img {
-      width: 100%;
-      height: 100%;
-      border-radius: 30px;
-      border: 5px solid #432505;
-      display: block;
-      object-fit: cover;            /* crops slightly instead of squashing */
-      box-sizing: border-box;       /* keeps the 5px border inside the 100% width */
-    }
-    
-    .section2textbox {
-      background-color: #432505;
-      border-radius: 30px;
-      padding: 0 25px 30px;
-    }
-    
-    .section2list {
-/*       margin: 20px 0 20px; */
-      background-color: blue;
-      border-radius: 30px;
-      padding: 0 20px;
-    }
-    
-    .section2textbox h3 {      /* or h1, whichever tag you used */
-      margin: 30px 0 12px;        /* no top margin, 12px below: adjust to taste */
-    }
-        
-  </style>
-</head>
-  
-<body> 
-  <div class="leHead">
-    <div>
-      <a href="home.html">
-      <img src="smirk-cat.gif" alt="logo placeholder">
+<html lang="en-ca">
+  <head>
+    <title>Hammer's Travel Diary</title>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Gorditas:wght@400;700&family=Poetsen+One&family=Spicy+Rice&display=swap" rel="stylesheet">
+    <style>
+      h1,
+      h2 {
+        font-family: "Spicy Rice", sans-serif;
+        font-weight: 400;
+      }
+
+      h1 {
+        font-size: 3.75em;
+        margin: 10px;
+      }
+
+      h2 {
+        font-size: 2.5em;
+        margin: 0;
+      }
+
+      h3 {
+        font-family: "Gorditas", serif;
+        font-weight: 700;
+        font-size: 2.5em;
+      }
+
+      h4 {
+        font-family: "Balsamiq Sans", sans-serif;
+        font-size: 1.5em;
+        font-weight: 700;
+        color: #f1993b;
+      }
+
+      h5 {
+        font-family: "Gorditas", serif;
+        font-weight: 400;
+        font-size: 2.25em;
+        margin: 0;
+      }
+
+      p {
+        font-family: "Balsamiq Sans", sans-serif;
+        font-size: 1em;
+        line-height: 1.2em;
+      }
+
+      ul li {
+        font-family: "Gorditas", serif;
+        font-size: 1.5em;
+        color: #ffe6bd;
+      }
+
+      a {
+        text-decoration: none;
+        color: #432505;
+      }
+
+      .leHead a {
+        text-decoration: none;
+        color: #ffe6bd;
+      }
+
+      a:hover {
+        color: #f1993b;
+        text-decoration: underline wavy;
+        /*w3school*/
+      }
+
+      body {
+        text-align: center;
+        margin: 0 auto;
+        background-color: #C7A888;
+        padding: 0;
+        font-size: 18px;
+        color: #ffe6bd;
+      }
+
+      .bg {
+        box-sizing: border-box;
+        width: 1200px;
+        padding: 20px 0;
+        margin: 0 auto;
+        text-align: center;
+        background-color: #f9d2a9;
+      }
+
+      .leHead {
+        height: 100px;
+        background-color: #432505;
+        display: grid;
+        grid-template-columns: 30% 70%;
+        align-items: center;
+        padding: 0 20px;
+        text-align: center;
+      }
+
+      .leHead ul {
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        gap: 80px;
+        /* from w3school */
+      }
+
+      .leHead img {
+        width: auto;
+        height: 100px;
+      }
+
+      .section1content {
+        background-color: #432505;
+        border-radius: 50px;
+        text-align: center;
+        padding: 30px;
+        margin: 20px;
+        border: 10px double #a9d0f9;
+        color: #ffe6bd;
+      }
+
+      /*     title float anim */
+      .txt-float {
+        --c: var(--txt-color, #ffe6bd);
+        display: inline-block;
+        animation: txt-float-bob 3s ease-in-out infinite;
+      }
+
+      @keyframes txt-float-bob {
+
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+
+        50% {
+          transform: translateY(-0.15em);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+
+        .txt-float,
+        .txt-float *,
+        .txt-float::before,
+        .txt-float::after,
+        .txt-float *::before,
+        .txt-float *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+
+      .section2content {
+        margin: 80px 20px 20px;
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        text-align: left;
+        align-content: start;
+        /* rows only take the height they need */
+        gap: 18px;
+        /* also fixes the boxes touching each other */
+      }
+
+      .section2anim {
+        grid-row: 1 / span 2;
+        /* stretches the left box down both rows */
+        /*     align-content: center; */
+      }
+
+      .section2anim img {
+        width: 100%;
+        height: 100%;
+        border-radius: 30px;
+        border: 5px solid #432505;
+        display: block;
+        object-fit: cover;
+        /* crops slightly instead of squashing */
+        box-sizing: border-box;
+        /* keeps the 5px border inside the 100% width */
+      }
+
+      .section2textbox {
+        background-color: #432505;
+        border-radius: 30px;
+        padding: 0 25px 30px;
+      }
+
+      .section2list {
+        /*       margin: 20px 0 20px; */
+        background-color: blue;
+        border-radius: 30px;
+        padding: 0 20px;
+      }
+
+      .section2textbox h3 {
+        /* or h1, whichever tag you used */
+        margin: 30px 0 12px;
+        /* no top margin, 12px below: adjust to taste */
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="leHead">
+      <div>
+        <a href="home.html">
+          <img src="smirk-cat.gif" alt="logo placeholder">
         </a>
-    </div>
-    <nav><ul>
-      <li> <a href="drivedrive.html"> Drivedrive </a></li>
-      <li> <a href="nomnom.html"> Nomnom </a></li>
-      <li> <a href="jammings.html"> Jammings </a></li>
-     </ul></nav>
-  </div>
-  <div class="bg">
-    <div class="section1content">
-      <h1>Welcome to my travel diary :3</h1>
-        <h4>
-          Credentials, travelling tips and trick below.<br> Check it out!!!
-        </h4>
-      <img src="alanta.jpg" alt="placeholder for something" style="height: 50%">
-    </div> <!-- end of sec 1 -->
-    
-    <div class="section2content">
-      <div class="section2anim">
-        <img src="mememe.gif" alt="me on USS Enterprise in San Diego, CA">
       </div>
-      <div class="section2textbox">
-        <h3>Yooohooo</h3>
-        <p>
-        I’m Han, a 2nd year GBDA student at UWaterloo. I'm a sucker for travelling and sidequests. Most of my free time are dedicated for roaming around &amp check out new places no matter how big or small the distance is. It's me and my car against the world<br><br>
-       Wherever the wind takes me,<br>
-       I'll be there.
-       
+      <nav>
+        <ul>
+          <li> <a href="drivedrive.html"> Drivedrive </a></li>
+          <li> <a href="nomnom.html"> Nomnom </a></li>
+          <li> <a href="jammings.html"> Jammings </a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="bg">
+      <div class="section1content">
+        <h1>
+          <div class="txt-float">Welcome to my <br> travel diary :3</div>
+        </h1>
+        <h4>
+          Travel history, food &amp drinks raves, music recs, you name it.<br>
+          Everything's here!!! Check it out!
+        </h4>
+        <h4>
+          so imagine there's like an animation going on here<br>
+          kinda like a car driving through <br>
+          think of umm the dinosaur game running type stuff
+        </h4>
+      </div> <!-- end of sec 1 -->
+
+      <div class="section2content">
+        <div class="section2anim">
+          <img src="mememe.gif" alt="me on USS Enterprise in San Diego, CA">
+        </div>
+        <div class="section2textbox">
+          <h3>Yooohooo</h3>
+          <p>
+            I’m Han, a 2nd year GBDA student at UWaterloo. I'm a sucker for travelling and sidequests. Most of my free time are dedicated for roaming around &amp check out new places no matter how big or small the distance is. It's me and my car against the world<br><br>
+            Wherever the wind takes me,<br>
+            I'll be there.
+          </p>
         </div> <!-- section 2 high textbox -->
         <div class="section2textbox">
           <div class="section2list">
             <p>
-            Provinces driven to: 6
-          </p> 
+              Provinces driven to: 6
+            </p>
           </div>
           <div class="section2list">
             <p>
-            States driven to: 17
-          </p> 
+              States driven to: 17
+            </p>
           </div>
           <div class="section2list">
             <p>
-            Countries visited out of NA: 3
-          </p> 
+              Countries visited out of NA: 3
+            </p>
           </div>
-      </div> <!-- section 2 low textbox -->
+        </div> <!-- section 2 low textbox -->
       </div> <!-- end of sec 2 -->
-    <h1>
-      Contact me n stuff juseyo
-    </h1>
-    <h5> <a href="mailto:h226nguy@uwaterloo.ca">h226nguy@uwaterloo.ca</a></h5><br>
+      <h1>
+        Contact me n stuff juseyo
+      </h1>
+      <h5> <a href="mailto:h226nguy@uwaterloo.ca">h226nguy@uwaterloo.ca</a></h5><br>
     </div> <!-- end of bg -->
- 
+    <!--   https://www.aicssanimations.com/directory/Text-Animations/float
+  -->
 
-</body>
-  
+  </body>
+
 </html>
