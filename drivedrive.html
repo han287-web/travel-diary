@@ -43,12 +43,14 @@
         font-weight: 400;
         font-size: 2em;
         margin: 0;
+        padding: 0;
       }
 
       p {
         font-family: "Balsamiq Sans", sans-serif;
         font-size: 1em;
         line-height: 1.2em;
+        
       }
 
      ul li {
@@ -141,18 +143,20 @@
       }
 
       .section1car {
-        /*     background-color: green; */
         margin: 10px 40px;
-        
       }
 
       .section1car img {
         width: 100%;
-        height: auto;
+        aspect-ratio: 4/3;
         border: 10px solid #432505;
         border-radius: 30px;
         box-sizing: border-box;
         /*w3dschool*/
+        object-fit: cover;
+      }
+      .section1car h4 {
+        margin: 30px 0 10px;
       }
 
       .section2master {
@@ -198,7 +202,7 @@
 
       .section2-3content p,
       .section2-3content h5 {
-        padding: 20px 30px;
+        padding: 20px 20px;
       }
       
 /*       CLAUDE + W3SCHOOL SLIDESHOW IMAGE */
@@ -287,17 +291,10 @@
     
       <div class="section1content">
         <div class="section1car">
-          <img src="drivedrivepics/camry.jpeg" alt="placeholder for murano">
+          <img src="drivedrivepics/nissan.png" alt="placeholder for murano">
           <h4>
             2012 Nissan Murano<br>
             (2019 - 230.000km)
-          </h4>
-        </div>
-        <div class="section1car">
-          <img src="drivedrivepics/camry.jpeg" alt="placeholder for r350">
-          <h4>
-            2014 Lexus R350<br>
-            (2020 - 200.000km)
           </h4>
         </div>
         <div class="section1car">
@@ -307,6 +304,14 @@
             (2023 - 140.000km)
           </h4>
         </div>
+        <div class="section1car">
+          <img src="drivedrivepics/lexus.png" alt="placeholder for r350">
+          <h4>
+            2014 Lexus R350<br>
+            (2020 - 200.000km)
+          </h4>
+        </div>
+        
       </div>
 
     <div class="subhead">
@@ -345,8 +350,8 @@
           <div class="section2text">
             <h5>British Columbia</h5>
             <p>
-          BC has been my home province for 4 years and I can't rave it enough to others. If you're a fan of nature scenery, mountains, lakes, this is the place for you. You can go on hikes, sightseeing, visit beautful gardens, and so many more. If you're planning on doing a road trip across BC, the highway sceneries here won't dissapoint you.
-         
+          BC has been my home province for 4 years and I can't rave it enough to others. If you're a fan of nature scenery, mountains, lakes, this is the place for you. You can go on hikes, sightseeing, visit beautful gardens, and so many more. If you're planning on doing a road trip across BC, the highway sceneries here won't dissapoint you. <br><br>
+              Visited: 90% of Southern BC cities, Victoria, Squamish
             </p>
           </div>
         </div>
@@ -356,12 +361,13 @@
           <div class="section2text">
             <h5>Ontario</h5>
             <p>
-              Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie
+              Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie<br><br>
+              Visited: Toronto, Niagara, Kingston, Ottawa, Kenora, Thunder Bay
             </p>
           </div>
           <div class="section2-2content" style="grid-column: span 2;">
-              <div class="slideshow">
-    <div class="frame">
+          <div class="slideshow">
+        <div class="frame">
       <div class="slide">
         <img src="drivedrivepics/onpics/toronto.jpeg" alt="Toronto">
         <p class="slide-caption">View from CN Tower, Toronto</p>
@@ -386,34 +392,65 @@
             <img class="section2img" style="aspect-ratio: 1/1" src="drivedrivepics/sask.jpg" alt="highway 6 at fort qu'appelle, sk">
             <h5>Saskatchewan</h5>
             <p>
-             I lived in Regina, SK for 2 years back during Covid. People weren't exaggerating about Saskatchewan's flatness - you can see almost 10km down the skyline! Popular cities are Regina and Saskatoon, they're quite slow-paced imo. I don't recommend going here for vacation, however, due to the fact that there's not much to do here aside from driving through canola fields.
+             I lived in Regina, SK for 2 years back during Covid. People weren't exaggerating about Saskatchewan's flatness - you can see almost 10km down the skyline! SK is less attractive in terms of tourism due to its slow pacing, but I'd say it's worth driving on Highway 1 through the province at least once. Take in the true vibe of static flatness. <br><br>
+              Visited: Regina, Saskatoon, Moose Jaw, Swift Current, Yorkton
             </p>
           </div>
           <div class="section2-3content">
             <img class="section2img" style="aspect-ratio: 1/1" src="drivedrivepics/montreal.jpg" alt="notredame basillica, montreal, qb">
             <h5>Quebec</h5>
             <p>
-             Quebec is an older province, it has this dark academia, old-school vibe in both its people and architecture. Montreal was very beautiful and bustling with small pathway (reminds me of downtown San Francisco). However, be prepared to communicate in French. I remember having to navigate the road while using translator because all of the signs &amp detour info were in French! No English!
+             Quebec is an older province, it has this dark academia, old-school vibe in both its people and architecture. Montreal was very beautiful and bustling with small pathway (reminds me of downtown San Francisco). However, be prepared to communicate in French. I remember having to navigate the road while using translator because all of the signs &amp detour info were in French! No English! <br><br>
+              Visited: Montreal
             </p>
           </div>
           <div class="section2-3content">
             <img class="section2img" style="aspect-ratio: 1/1" src="drivedrivepics/calgary.jpg" alt="calgary tower, calgary, ab">
             <h5>Alberta</h5>
             <p>
-              Alberta has two spectrum - busy cities and goregous national parks. Doing shopping sprees and eat out is a must in Calgary. AB has the lowest tax rate in the country (5-6%), and it's also multicultural so we've had lots of good food during our visit. Banff is a must-go attraction as well, but be aware of peak season because it gets REALLY chaotic up there. There's also many lakes nearby (Lake Louise) that are perfect photo-ops.
+            Alberta has two spectrum - busy cities and goregous national parks. Doing shopping sprees and eat out is a must in Calgary. AB has the lowest tax rate in the country (5-6%), and it's also multicultural so we've had lots of good food during our visit. Banff is a must-go attraction as well, but be aware of peak season because it gets REALLY chaotic up there.<br><br>
+              Visited: Calgary, Edmonton, Red Deer, Lethbridge, Banff
             </p>
           </div>
         </div>
 
         <div class="section2-1">
           <div class="section2-1content" style="grid-column: span 2;">
-            <img class="section2img" src="drivedrivepics/newyork.jpeg" alt="statue of liberty, ny">
+          <div class="slideshow">
+        <div class="frame">
+      <div class="slide">
+         <img class="section2img" src="drivedrivepics/uspics/newyork.jpeg" alt="New York City">
+        <p class="slide-caption">Statue of Liberty, NY</p>
+      </div>
+      <div class="slide">
+        <img src="drivedrivepics/uspics/lasvegas.jpeg" alt="Las Vegas">
+        <p class="slide-caption">Downtown Las Vegas, NV</p>
+      </div>
+      <div class="slide">
+        <img src="drivedrivepics/uspics/la.jpeg" alt="Orange County">
+        <p class="slide-caption">Orange County, CA</p>
+      </div>
+          <div class="slide">
+        <img src="drivedrivepics/uspics/keywest.jpeg" alt="Key West">
+        <p class="slide-caption">Key West Beach, FL</p>
+      </div>
+          <div class="slide">
+        <img src="drivedrivepics/uspics/washingtondc.jpeg" alt="Washington DC">
+        <p class="slide-caption">Capitol Building, Washington</p>
+      </div>
+      <button class="arrow prev" type="button" data-aria-label="Previous slide">❮</button>
+      <button class="arrow next" type="button" data-aria-label="Next slide">❯</button>
+      </div>
+      </div>
           </div>
           <div class="section2text">
             <h5>
-              New York City
+              US States
             </h5>
-            <h2>Testing font load h2</h2>
+            <p>
+              We've driven through the entire West Coast and East Coast (up to NY). In general, the U.S has much more attraction and their highways are top notch, but the pacing is much faster than Canada. The driving style can get very chaotic, imagine Highway 401 but triple that chaoticness. Sceneries can vary between states, but most are metropolitan-centric.<br><br>
+              Visited: Seattle, Los Angeles, New York City, Tampa, Key West, Washington DC
+            </p>
           </div>
         </div>
       </div>

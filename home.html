@@ -27,6 +27,7 @@
         font-family: "Gorditas", serif;
         font-weight: 700;
         font-size: 2.5em;
+        margin: 0.5em 0;
       }
 
       h4 {
@@ -114,28 +115,29 @@
       
 
       .section1content {
-        background-color: #7792AD;
+        background-color: #ffe6bd;
         height: 600px;
         border-radius: 50px;
-        text-align: center;
-        align-content: center;
         margin: 20px;
-        border: 10px double #432505;
+        border: 10px solid #432505;
         overflow: hidden;
         position: relative;
-      }
-
-      .section1overlay {
-        background-color: rgba(0, 0, 0, 0.5);
-        height: 100%;
-        padding: 0;
+        z-index: 2;
       }
 
       .section1content img {
         width: 100%;
         height: auto;
       }
+      
+      .section1content h1, .section1content h4 {
+        color: #432505;
+        padding: 30px 100px;
+      }
 
+      .section1content:last-child {
+        justify-content: bottom;
+      }
       /*     title float anim */
       .txt-float {
         display: inline-block;
@@ -150,7 +152,7 @@
         }
 
         50% {
-          transform: translateY(-0.15em);
+          transform: translateY(-0.3em);
         }
       }
 
@@ -177,14 +179,8 @@
         text-align: left;
         align-content: start;
         /* rows only take the height they need */
-        gap: 18px;
+        gap: 20px;
         /* also fixes the boxes touching each other */
-      }
-
-      .section2anim {
-        grid-row: 1 / span 2;
-        /* stretches the left box down both rows */
-        /*     align-content: center; */
       }
 
       .section2anim img {
@@ -202,22 +198,20 @@
       .section2textbox {
         background-color: #432505;
         border-radius: 30px;
-        padding: 0 25px 30px;
+        padding: 10px 25px;
       }
 
       .section2list {
-        /*       margin: 20px 0 20px; */
+        margin: 10px 0;
         background-color: blue;
         border-radius: 30px;
-        padding: 0 20px;
+        padding: 10px 15px;
       }
-
-      .section2textbox h3 {
-        /* or h1, whichever tag you used */
-        margin: 30px 0 12px;
-        /* no top margin, 12px below: adjust to taste */
+      
+      .section2list p {
+        padding: 0;
+        margin: 0;
       }
-
       /*       claude code for animation */
       .panel {
         position: relative;
@@ -236,11 +230,21 @@
         background-image: url('loop.png');
         /* see the path note below */
         background-repeat: repeat-x;
-        background-size: auto 90%;
+        background-size: 4200px auto;
         /* image height = box height, width scales */
         background-position: 0 bottom;
-        animation: scroll-scene 30s linear infinite;
+        animation: scroll-scene 45s linear infinite;
       }
+      
+      .panel-car {
+  position: absolute;      /* positioned against .section1content, which already has position: relative */
+  z-index: 0;              /* above the scene (0), below the text (2) */
+  left: 10%;               /* horizontal spot */
+  bottom: 100px;            /* vertical spot: match this to the road in your loop image */
+  width: 20%;
+  height: auto;
+  pointer-events: none;    /* clicks pass through to your content */
+}
 
       .panel-content {
         position: relative;
@@ -248,10 +252,11 @@
         /* sits above the scene */
         text-align: center;
       }
+      
 
       @keyframes scroll-scene {
         to {
-          background-position-x: -1400px;
+          background-position-x: -4200px;
         }
         /* must equal ONE tile's width, see below */
       }
@@ -285,51 +290,37 @@
     <div class="bg">
       <div class="section1content">
         <div class="panel-illu-scene"></div>
+        <div class="panel-car">
+          <div class="txt-float"><img src="car.png" alt="car anim"></div>
+        </div>
         <div class="panel-content">
-          <!--         <div class="section1overlay"> -->
           <h1>
-            <div class="txt-float">Welcome to my <br> travel diary :3</div>
+            Hammer's Travel Diary
           </h1>
-          <h4>
+        </div>
+          <div class="panel-content">
+            <h4>
             Travel history, food &amp drinks raves, music recs, you name it.<br>
             Everything's here!!! Check it out!
           </h4>
-          <!--       <img src="asset1.png" alt="anim test"> -->
         </div>
       </div> <!-- end of sec 1 -->
 
       <div class="section2content">
         <div class="section2anim">
-          <img src="mememe.gif" alt="me on USS Enterprise in San Diego, CA">
+          <img src="mememe2.jpeg" alt="me on USS Enterprise in San Diego, CA">
         </div>
         <div class="section2textbox">
-          <h3>Yooohooo</h3>
+          <h3>Say CHEESE</h3>
           <p>
-            I’m Han, a 2nd year GBDA student at UWaterloo. I'm a sucker for travelling and sidequests. Most of my free time are dedicated for roaming around &amp check out new places no matter how big or small the distance is. It's me and my car against the world<br><br>
-            Wherever the wind takes me,<br>
-            I'll be there.
+            I’m Han, a 2nd year GBDA student at UWaterloo. I'm a sucker for travelling and sidequests. Most of my free time are dedicated for roaming around &amp check out new places no matter how big or small the distance is. I perfer to drive over public transportation/planes during vacation because there's so much more I can see along the way there too.  <br><br>
+            Being an out-of-province student, I believe in making the most of out my time, wherever I am.
           </p>
         </div> <!-- section 2 high textbox -->
-        <div class="section2textbox">
-          <div class="section2list">
-            <p>
-              Provinces driven to: 6
-            </p>
-          </div>
-          <div class="section2list">
-            <p>
-              States driven to: 17
-            </p>
-          </div>
-          <div class="section2list">
-            <p>
-              Countries visited out of NA: 3
-            </p>
-          </div>
-        </div> <!-- section 2 low textbox -->
+     
       </div> <!-- end of sec 2 -->
       <h2 style="color: #432505">
-        Contact me n stuff juseyo
+        You only live once. Go out and discover!
       </h2>
     </div> <!-- end of bg -->
     <div class="leFooter">
