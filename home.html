@@ -33,7 +33,7 @@
         font-family: "Balsamiq Sans", sans-serif;
         font-size: 1.5em;
         font-weight: 700;
-        color: #f1993b;
+/*         color: #f1993b; */
       }
 
       h5 {
@@ -57,11 +57,6 @@
 
       a {
         text-decoration: none;
-        color: #432505;
-      }
-
-      .leHead a {
-        text-decoration: none;
         color: #ffe6bd;
       }
 
@@ -70,11 +65,11 @@
         text-decoration: underline wavy;
         /*w3school*/
       }
-
+      
       body {
         text-align: center;
         margin: 0 auto;
-        background-color: #C7A888;
+        background-color: #f9d2a9;
         padding: 0;
         font-size: 18px;
         color: #ffe6bd;
@@ -97,8 +92,18 @@
         align-items: center;
         text-align: center;
       }
+      
+       .leFooter {
+        padding: 0 200px;
+        background-color: #2D1A04;
+        display: grid;
+        align-items: center;
+        text-align: right;
+        grid-template-columns: 1fr 1fr;
+        justify-content: space-between;
+      }
 
-      .leHead ul {
+      .leHead ul, .leFooter ul {
         display: flex;
         justify-content: center;
         list-style: none;
@@ -106,11 +111,7 @@
         padding: 0;
         /* from w3school */
       }
-
-      .leHead img {
-        width: auto;
-        height: 100px;
-      }
+      
 
       .section1content {
         background-color: #7792AD;
@@ -123,14 +124,14 @@
         overflow: hidden;
         position: relative;
       }
-      
+
       .section1overlay {
-        background-color: rgba(0,0,0,0.5);
+        background-color: rgba(0, 0, 0, 0.5);
         height: 100%;
         padding: 0;
       }
-      
-      .section1content img{
+
+      .section1content img {
         width: 100%;
         height: auto;
       }
@@ -166,8 +167,8 @@
           transition-duration: 0.01ms !important;
         }
       }
-      
-/*       section 1 strip animation sauce from insta */
+
+      /*       section 1 strip animation sauce from insta */
 
       .section2content {
         margin: 80px 20px 20px;
@@ -190,7 +191,7 @@
         width: 100%;
         height: 100%;
         border-radius: 30px;
-        border: 5px solid #432505;
+        border: 10px double #432505;
         display: block;
         object-fit: cover;
         /* crops slightly instead of squashing */
@@ -216,37 +217,46 @@
         margin: 30px 0 12px;
         /* no top margin, 12px below: adjust to taste */
       }
-      
-/*       claude code for animation */
+
+      /*       claude code for animation */
       .panel {
-  position: relative;          /* the scene is positioned relative to this box */
-  overflow: hidden;            /* clips the scene to the rounded corners */
-  border-radius: 40px;
-  min-height: 500px;
-  background-color: #432505;
-}
+        position: relative;
+        /* the scene is positioned relative to this box */
+        overflow: hidden;
+        /* clips the scene to the rounded corners */
+        border-radius: 40px;
+        min-height: 500px;
+        background-color: #432505;
+      }
 
-.panel-illu-scene {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  background-image: url('loop.png');   /* see the path note below */
-  background-repeat: repeat-x;
-  background-size: auto 90%;          /* image height = box height, width scales */
-  background-position: 0 bottom;
-  animation: scroll-scene 20s linear infinite;
-}
+      .panel-illu-scene {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        background-image: url('loop.png');
+        /* see the path note below */
+        background-repeat: repeat-x;
+        background-size: auto 90%;
+        /* image height = box height, width scales */
+        background-position: 0 bottom;
+        animation: scroll-scene 30s linear infinite;
+      }
 
-.panel-content {
-  position: relative;
-  z-index: 2;                  /* sits above the scene */
-  text-align: center;
-}
+      .panel-content {
+        position: relative;
+        z-index: 2;
+        /* sits above the scene */
+        text-align: center;
+      }
 
-@keyframes scroll-scene {
-  to { background-position-x: -1600px; }   /* must equal ONE tile's width, see below */
-}
-
+      @keyframes scroll-scene {
+        to {
+          background-position-x: -1400px;
+        }
+        /* must equal ONE tile's width, see below */
+      }
+      
+      
     </style>
   </head>
 
@@ -256,35 +266,35 @@
         <ul>
           <li> <a href="home.html"> Home </a></li>
           <li> <a href="drivedrive.html"> Drivedrive </a></li>
-        </ul> 
+        </ul>
       </div>
       <div>
         <h4>
-        (˶ˆᗜˆ˵)  
+          (˶ˆᗜˆ˵)
         </h4>
       </div>
-      <div> 
-      <nav>
-        <ul>
-          <li> <a href="nomnom.html"> Nomnom </a></li>
-          <li> <a href="jammings.html"> Jammings </a></li>
-        </ul>
-      </nav>
+      <div>
+        <nav>
+          <ul>
+            <li> <a href="nomnom.html"> Nomnom </a></li>
+            <li> <a href="jammings.html"> Jammings </a></li>
+          </ul>
+        </nav>
       </div>
     </div>
     <div class="bg">
       <div class="section1content">
         <div class="panel-illu-scene"></div>
         <div class="panel-content">
-<!--         <div class="section1overlay"> -->
-        <h1>
-          <div class="txt-float">Welcome to my <br> travel diary :3</div>
-        </h1>
-        <h4>
-          Travel history, food &amp drinks raves, music recs, you name it.<br>
-          Everything's here!!! Check it out!
-        </h4>
-<!--       <img src="asset1.png" alt="anim test"> -->
+          <!--         <div class="section1overlay"> -->
+          <h1>
+            <div class="txt-float">Welcome to my <br> travel diary :3</div>
+          </h1>
+          <h4>
+            Travel history, food &amp drinks raves, music recs, you name it.<br>
+            Everything's here!!! Check it out!
+          </h4>
+          <!--       <img src="asset1.png" alt="anim test"> -->
         </div>
       </div> <!-- end of sec 1 -->
 
@@ -321,16 +331,24 @@
       <h2 style="color: #432505">
         Contact me n stuff juseyo
       </h2>
-      <h5> <a href="mailto:h226nguy@uwaterloo.ca">h226nguy@uwaterloo.ca</a></h5><br>
     </div> <!-- end of bg -->
-  <div class="leHead">
-      <nav>
-        <ul>
-          <li> <a href="drivedrive.html"> Drivedrive </a></li>
-          <li> <a href="nomnom.html"> Nomnom </a></li>
-          <li> <a href="jammings.html"> Jammings </a></li>
-        </ul>
-      </nav>
+    <div class="leFooter">
+      <div>
+        <nav>
+          <ul>
+<!--             <li> <a href="home.html"> Home </a></li> -->
+            <li> <a href="drivedrive.html"> Drivedrive </a></li>
+            <li> <a href="nomnom.html"> Nomnom </a></li>
+            <li> <a href="jammings.html#"> Jammings </a></li>
+          </ul>
+        </nav>
+      </div>
+    <div>
+        <h4>
+         ⇢ <a href="mailto:h226nguy@uwaterloo.ca" style="color: #f1993b;">Shoot me an email</a> :3
+       </h4>
+      </div>
+       
     </div>
 
   </body>

@@ -35,7 +35,6 @@
         font-family: "Balsamiq Sans", sans-serif;
         font-size: 1.5em;
         font-weight: 700;
-       margin: 20px 0;;
 /*         color: black; */
       }
 
@@ -52,10 +51,21 @@
         line-height: 1.2em;
       }
 
-      ul li a {
+     ul li {
         font-family: "Gorditas", serif;
         font-size: 1.5em;
         color: #ffe6bd;
+      }
+
+      a {
+        text-decoration: none;
+        color: #ffe6bd;
+      }
+
+      a:hover {
+        color: #f1993b;
+        text-decoration: underline wavy;
+        /*w3school*/
       }
 
       body {
@@ -70,46 +80,38 @@
       .bg {
         box-sizing: border-box;
         width: 1200px;
-        padding: 20px;
+        padding: 20px 0;
         margin: 0 auto;
         text-align: center;
         background-color: #f9d2a9;
-/*         background-color: #c69c6d; */
       }
 
       .leHead {
-        height: 100px;
-        /*         background-color: #432505; */
-        /*         darker brown than subhead below */
+        padding: 0 200px;
         background-color: #2D1A04;
         display: grid;
-        grid-template-columns: 30% 70%;
+        grid-template-columns: 1fr auto 1fr;
         align-items: center;
-        padding: 0 20px;
         text-align: center;
       }
+      
+       .leFooter {
+        padding: 0 200px;
+        background-color: #2D1A04;
+        display: grid;
+        align-items: center;
+        text-align: right;
+        grid-template-columns: 1fr 1fr;
+        justify-content: space-between;
+      }
 
-      .leHead ul {
+      .leHead ul, .leFooter ul {
         display: flex;
         justify-content: center;
         list-style: none;
         gap: 80px;
+        padding: 0;
         /* from w3school */
-      }
-
-      .leHead a {
-        text-decoration: none;
-      }
-
-      .leHead a:hover {
-        color: #f1993b;
-        text-decoration: underline wavy;
-        /*w3school*/
-      }
-
-      .leHead img {
-        width: auto;
-        height: 100px;
       }
 
       .titlepage {
@@ -179,10 +181,8 @@
         /* truly equal columns */
         gap: 20px;
       }
-
-      .section2-1 .section2img,
-      .section2-2 .section2img {
-        height: 425px;
+      .section2-1 p, .section2-2 p {
+       text-align: left;
       }
 
       .section2text {
@@ -253,17 +253,24 @@
   <body>
     <div class="leHead">
       <div>
-        <a href="home.html">
-          <img src="smirk-cat.gif" alt="logo placeholder">
-        </a>
-      </div>
-      <nav>
         <ul>
+          <li> <a href="home.html"> Home </a></li>
           <li> <a href="drivedrive.html"> Drivedrive </a></li>
-          <li> <a href="nomnom.html"> Nomnom </a></li>
-          <li> <a href="jammings.html"> Jammings </a></li>
         </ul>
-      </nav>
+      </div>
+      <div>
+        <h4>
+          (˶ˆᗜˆ˵)
+        </h4>
+      </div>
+      <div>
+        <nav>
+          <ul>
+            <li> <a href="nomnom.html"> Nomnom </a></li>
+            <li> <a href="jammings.html"> Jammings </a></li>
+          </ul>
+        </nav>
+      </div>
     </div>
 
     <div class="titlepage">
@@ -379,21 +386,21 @@
             <img class="section2img" style="aspect-ratio: 1/1" src="drivedrivepics/sask.jpg" alt="highway 6 at fort qu'appelle, sk">
             <h5>Saskatchewan</h5>
             <p>
-              imagine i have something ready here rn im just writing gibberish its 415am at the time im writing this im running on one coke and a dream too so this might be my alter ego typing idek
+             I lived in Regina, SK for 2 years back during Covid. People weren't exaggerating about Saskatchewan's flatness - you can see almost 10km down the skyline! Popular cities are Regina and Saskatoon, they're quite slow-paced imo. I don't recommend going here for vacation, however, due to the fact that there's not much to do here aside from driving through canola fields.
             </p>
           </div>
           <div class="section2-3content">
             <img class="section2img" style="aspect-ratio: 1/1" src="drivedrivepics/montreal.jpg" alt="notredame basillica, montreal, qb">
             <h5>Quebec</h5>
             <p>
-              imagine i have something ready here rn im just writing gibberish its 415am at the time im writing this im running on one coke and a dream too so this might be my alter ego typing idek
+             Quebec is an older province, it has this dark academia, old-school vibe in both its people and architecture. Montreal was very beautiful and bustling with small pathway (reminds me of downtown San Francisco). However, be prepared to communicate in French. I remember having to navigate the road while using translator because all of the signs &amp detour info were in French! No English!
             </p>
           </div>
           <div class="section2-3content">
             <img class="section2img" style="aspect-ratio: 1/1" src="drivedrivepics/calgary.jpg" alt="calgary tower, calgary, ab">
             <h5>Alberta</h5>
             <p>
-              imagine i have something ready here rn im just writing gibberish its 415am at the time im writing this im running on one coke and a dream too so this might be my alter ego typing idek
+              Alberta has two spectrum - busy cities and goregous national parks. Doing shopping sprees and eat out is a must in Calgary. AB has the lowest tax rate in the country (5-6%), and it's also multicultural so we've had lots of good food during our visit. Banff is a must-go attraction as well, but be aware of peak season because it gets REALLY chaotic up there. There's also many lakes nearby (Lake Louise) that are perfect photo-ops.
             </p>
           </div>
         </div>
@@ -410,6 +417,24 @@
           </div>
         </div>
       </div>
+    </div>
+    <div class="leFooter">
+      <div>
+        <nav>
+          <ul>
+            <li> <a href="home.html"> Home </a></li>
+<!--             <li> <a href="drivedrive.html"> Drivedrive </a></li> -->
+            <li> <a href="nomnom.html"> Nomnom </a></li>
+            <li> <a href="jammings.html"> Jammings </a></li>
+          </ul>
+        </nav>
+      </div>
+    <div>
+        <h4>
+         ⇢ <a href="mailto:h226nguy@uwaterloo.ca" style="color: #f1993b;">Suggestions for my next stop?</a> :3
+       </h4>
+      </div>
+       
     </div>
 
     <!-- ===== CLAUDE - COPY THIS SCRIPT ONCE, at the end of <body> ===== -->

@@ -35,7 +35,6 @@
         font-family: "Balsamiq Sans", sans-serif;
         font-size: 1.5em;
         font-weight: 700;
-       margin: 20px 0;;
 /*         color: black; */
       }
 
@@ -52,10 +51,21 @@
         line-height: 1.2em;
       }
 
-      ul li a {
+     ul li {
         font-family: "Gorditas", serif;
         font-size: 1.5em;
         color: #ffe6bd;
+      }
+
+      a {
+        text-decoration: none;
+        color: #ffe6bd;
+      }
+
+      a:hover {
+        color: #f1993b;
+        text-decoration: underline wavy;
+        /*w3school*/
       }
 
       body {
@@ -67,33 +77,40 @@
         color: #ffe6bd;
       }
 
-      .bg {
+     .bg {
         box-sizing: border-box;
         width: 1200px;
         padding: 20px;
         margin: 0 auto;
         text-align: center;
         background-color: #f9d2a9;
-/*         background-color: #c69c6d; */
       }
 
       .leHead {
-        height: 100px;
-        /*         background-color: #432505; */
-        /*         darker brown than subhead below */
+        padding: 0 200px;
         background-color: #2D1A04;
         display: grid;
-        grid-template-columns: 30% 70%;
+        grid-template-columns: 1fr auto 1fr;
         align-items: center;
-        padding: 0 20px;
         text-align: center;
       }
+      
+       .leFooter {
+        padding: 0 200px;
+        background-color: #2D1A04;
+        display: grid;
+        align-items: center;
+        text-align: right;
+        grid-template-columns: 1fr 1fr;
+        justify-content: space-between;
+      }
 
-      .leHead ul {
+      .leHead ul, .leFooter ul {
         display: flex;
         justify-content: center;
         list-style: none;
         gap: 80px;
+        padding: 0;
         /* from w3school */
       }
 
@@ -115,11 +132,6 @@
         color: #f1993b;
         text-decoration: underline wavy;
         /*w3school*/
-      }
-
-      .leHead img {
-        width: auto;
-        height: 100px;
       }
 
       .titlepage {
@@ -188,23 +200,30 @@
   <body>
    <div class="leHead">
       <div>
-        <a href="home.html">
-          <img src="smirk-cat.gif" alt="logo placeholder">
-        </a>
-      </div>
-      <nav>
         <ul>
+          <li> <a href="home.html"> Home </a></li>
           <li> <a href="drivedrive.html"> Drivedrive </a></li>
-          <li> <a href="nomnom.html"> Nomnom </a></li>
-          <li> <a href="jammings.html"> Jammings </a></li>
         </ul>
-      </nav>
+      </div>
+      <div>
+        <h4>
+          (˶ˆᗜˆ˵)
+        </h4>
+      </div>
+      <div>
+        <nav>
+          <ul>
+            <li> <a href="nomnom.html"> Nomnom </a></li>
+            <li> <a href="jammings.html"> Jammings </a></li>
+          </ul>
+        </nav>
+      </div>
     </div>
 
     <div class="titlepage">
       <h1>Road Trip Jams</h1>
       <h3>
-        Want to hear something new? exciting?<br>
+        Want to hear something new &amp exciting?<br>
         Check out my recent repeats!
       </h3>
     </div>
@@ -252,7 +271,7 @@
       
       <div class="rec">
       <img src="jammingspics/morning-dew.jpeg" alt="MSR - Morning Dew">
-        <h5>MSR, Adam Gubman - Morning Dew</h5>
+        <h5>MSR, Adam Gubman <br>- Morning Dew</h5>
         <p>Language: English<br>
           Genre: Contemporary Folk</p>
       </div>
@@ -267,11 +286,29 @@
       
       <div class="jumptospot">
         <h2>
-        Listen to these recs (and some more) on <a href="https://open.spotify.com/playlist/35KUd89lJu45vA1VlT919A?si=05435e88d52d4f42"> Spotify!</a>  
+        Listen to these recs (and more alike) on <a href="https://open.spotify.com/playlist/35KUd89lJu45vA1VlT919A?si=05435e88d52d4f42"> Spotify!</a>  
         </h2>
       </div>
     </div>
     
+    <div class="leFooter">
+      <div>
+        <nav>
+          <ul>
+            <li> <a href="home.html"> Home </a></li>
+            <li> <a href="drivedrive.html"> Drivedrive </a></li>
+            <li> <a href="nomnom.html"> Nomnom </a></li>
+<!--             <li> <a href="jammings.html"> Jammings </a></li> -->
+          </ul>
+        </nav>
+      </div>
+    <div>
+        <h4>
+         ⇢ <a href="mailto:h226nguy@uwaterloo.ca" style="color: #f1993b;">Share your music taste w. me</a> :3
+       </h4>
+      </div>
+       
+    </div>
     
   </body>
 </html>
