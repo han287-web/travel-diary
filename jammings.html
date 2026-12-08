@@ -1,1 +1,277 @@
-bangers
+<!DOCTYPE html>
+<html lang="en-ca">
+  <head>
+    <title> Travel Diary: DriveDrive</title>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Gorditas:wght@400;700&family=Poetsen+One&family=Spicy+Rice&display=swap" rel="stylesheet">
+    <style>
+      h1,
+      h2 {
+        font-family: "Spicy Rice", sans-serif;
+        font-weight: 400;
+      }
+
+      h1 {
+        font-size: 3.75em;
+        margin: 10px;
+        /*     color: #f1993b; */
+      }
+
+      h2 {
+        font-size: 2.5em;
+        margin: 0;
+      }
+
+      h3 {
+        font-family: "Gorditas", serif;
+        font-weight: 700;
+        font-size: 2.25em;
+        margin: 0;
+      }
+
+      h4 {
+        font-family: "Balsamiq Sans", sans-serif;
+        font-size: 1.5em;
+        font-weight: 700;
+       margin: 20px 0;;
+/*         color: black; */
+      }
+
+      h5 {
+        font-family: "Gorditas", serif;
+        font-weight: 400;
+        font-size: 1.75em;
+        margin: 0;
+      }
+
+      p {
+        font-family: "Balsamiq Sans", sans-serif;
+        font-size: 1em;
+        line-height: 1.2em;
+      }
+
+      ul li a {
+        font-family: "Gorditas", serif;
+        font-size: 1.5em;
+        color: #ffe6bd;
+      }
+
+      body {
+        text-align: center;
+        margin: 0 auto;
+        background-color: #f9d2a9;
+        padding: 0;
+        font-size: 18px;
+        color: #ffe6bd;
+      }
+
+      .bg {
+        box-sizing: border-box;
+        width: 1200px;
+        padding: 20px;
+        margin: 0 auto;
+        text-align: center;
+        background-color: #f9d2a9;
+/*         background-color: #c69c6d; */
+      }
+
+      .leHead {
+        height: 100px;
+        /*         background-color: #432505; */
+        /*         darker brown than subhead below */
+        background-color: #2D1A04;
+        display: grid;
+        grid-template-columns: 30% 70%;
+        align-items: center;
+        padding: 0 20px;
+        text-align: center;
+      }
+
+      .leHead ul {
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        gap: 80px;
+        /* from w3school */
+      }
+
+      .leHead a, .jumptospot a {
+        text-decoration: none;
+      }
+      
+      .jumptospot a {
+        color: #f1993b;
+      }
+      
+      .jumptospot a:hover {
+        color: red;
+        text-decoration: underline;
+      }
+      
+
+      .leHead a:hover, {
+        color: #f1993b;
+        text-decoration: underline wavy;
+        /*w3school*/
+      }
+
+      .leHead img {
+        width: auto;
+        height: 100px;
+      }
+
+      .titlepage {
+        width: 100%;
+        padding: 40px 0;
+        display: grid;
+        align-content: center;
+        justify-content: center;
+        background-color: #f9d2a9;
+        /*      background-color: blue; */
+        color: #432505;
+      }
+
+      .subhead {
+        background-color: #432505;
+        width: 100%;
+        padding: 15px 0;
+        color: #ffe6bd;
+      }
+  
+      .recslist {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));;
+        gap: 20px;
+        color: black;
+        margin: 30px 0;
+      }
+      .recslist p,
+      .recslist h5 {
+        padding: 0px 20px 30px;
+        color: #ffe6bd; 
+      }
+      
+      .rec {
+        background-color: #432505;
+        display: flex;
+        flex-direction: column;
+      }
+      .rec p:last-child {
+        margin-top: auto;
+      }
+      .recslist img {
+        width: 100%;
+        aspect-ratio: 1/1;
+        border: 15px solid #432505;
+        display: block;
+        object-fit: cover;
+        /* crops slightly instead of squashing */
+        box-sizing: border-box;
+        /* keeps the 15px border inside the 100% width */
+      }
+      
+      .jumptospot {
+/*         background-color: #432505; */
+        border: 5px solid #432505;
+        border-radius: 30px;
+        margin: 30px 0;
+        height: 100px;
+        align-content: center;
+        padding: 15px 50px;
+        color: #432505;
+      }
+      
+    </style>
+  </head>
+  <body>
+   <div class="leHead">
+      <div>
+        <a href="home.html">
+          <img src="smirk-cat.gif" alt="logo placeholder">
+        </a>
+      </div>
+      <nav>
+        <ul>
+          <li> <a href="drivedrive.html"> Drivedrive </a></li>
+          <li> <a href="nomnom.html"> Nomnom </a></li>
+          <li> <a href="jammings.html"> Jammings </a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="titlepage">
+      <h1>Road Trip Jams</h1>
+      <h3>
+        Want to hear something new? exciting?<br>
+        Check out my recent repeats!
+      </h3>
+    </div>
+
+    <div class="subhead">
+      <h2>Albums</h2>
+    </div> 
+    
+    <div class="bg">
+    <div class="recslist">
+      <div class="rec">
+      <img src="jammingspics/btsalbum.jpeg" alt="BTS - The Most Beautiful Moment In Life Pt.2">
+        <h5> BTS - 화양연화 Pt.2</h5>
+        <p>Language: Korean<br>
+          Genre: Hip Hop, Pop</p>
+      </div>
+      
+      <div class="rec">
+      <img src="jammingspics/malcolm-todd.jpeg" alt="Malcom Todd - Malcom Todd">
+        <h5> Malcolm Todd - Malcolm Todd</h5>
+        <p>Language: English<br>
+        Genre: Alternative RnB, Indie Pop</p>
+      </div>
+      
+      <div class="rec">
+      <img src="jammingspics/currents.jpeg" alt="Tame Impala - Currents">
+       <h5> Tame Impala - Currents</h5>
+        <p>Language: English<br>
+        Genre: Synthpop, Psychedelic Rock</p>
+      </div>
+      </div>
+    </div>
+    
+     <div class="subhead">
+      <h2>Songs</h2>
+    </div> 
+    
+    <div class="bg">
+    <div class="recslist">
+      <div class="rec">
+      <img src="jammingspics/m2m.jpeg" alt="Niki - Every Summertime">
+        <h5> M2M - The Day You Went Away</h5>
+        <p>Language: English<br>Genre: Teen Pop</p>
+      </div>
+      
+      <div class="rec">
+      <img src="jammingspics/morning-dew.jpeg" alt="MSR - Morning Dew">
+        <h5>MSR, Adam Gubman - Morning Dew</h5>
+        <p>Language: English<br>
+          Genre: Contemporary Folk</p>
+      </div>
+      
+      <div class="rec">
+      <img src="jammingspics/refrain.jpeg" alt="MyGo!!!!! - Refrain/輪符雨">
+       <h5> MyGO!!!!! <br>- 輪符雨/Refrain</h5>
+        <p>Language: Japanese<br>
+        Genre: Melodic Hardcore, Punk Rock</p>
+      </div>
+      </div>
+      
+      <div class="jumptospot">
+        <h2>
+        Listen to these recs (and some more) on <a href="https://open.spotify.com/playlist/35KUd89lJu45vA1VlT919A?si=05435e88d52d4f42"> Spotify!</a>  
+        </h2>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
