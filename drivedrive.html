@@ -35,6 +35,7 @@
         font-family: "Balsamiq Sans", sans-serif;
         font-size: 1.5em;
         font-weight: 700;
+       margin: 20px 0;;
 /*         color: black; */
       }
 
@@ -201,6 +202,56 @@
       .section2-3content h5 {
         padding: 20px 30px;
       }
+      
+/*       CLAUDE + W3SCHOOL SLIDESHOW IMAGE */
+  .slideshow { width: 100%; }
+
+  .slideshow .frame { position: relative; }   /* anchors the arrows */
+
+  .slideshow .slide { display: none; }
+  .slideshow .slide.active {
+    display: block;
+    animation: slidefade 0.8s;
+  }
+
+  .slideshow .slide img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;           /* crops instead of squashing */
+    border: 15px solid #432505;
+    box-sizing: border-box;
+  }
+
+  .slideshow .slide-caption {
+    position: absolute;
+    left: 15px; right: 15px; bottom: -3px;   /* sits inside the border */
+    padding: 10px 16px;
+    color: #ffe6bd;
+    background: rgba(0, 0, 0, 0.65);
+    text-align: center;
+  }
+
+  .slideshow .arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 16px;
+    border: 0;
+    background: transparent;
+    color: #ffe6bd;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.3s;
+  }
+  .slideshow .prev { left: 15px; }
+  .slideshow .next { right: 15px; }
+  .slideshow .arrow:hover { background: rgba(0, 0, 0, 0.8); }
+
+      
+      
     </style>
   </head>
 
@@ -234,21 +285,21 @@
     </div>
       <div class="section1content">
         <div class="section1car">
-          <img src="camry.jpg" alt="placeholder for murano">
+          <img src="drivedrivepics/camry.jpg" alt="placeholder for murano">
           <h4>
             2012 Nissan Murano<br>
             (2019 - 230.000km)
           </h4>
         </div>
         <div class="section1car">
-          <img src="camry.jpg" alt="placeholder for r350">
+          <img src="drivedrivepics/camry.jpg" alt="placeholder for r350">
           <h4>
             2014 Lexus R350<br>
             (2020 - 200.000km)
           </h4>
         </div>
         <div class="section1car">
-          <img src="camry.jpg" alt="1999 camry (mycar)">
+          <img src="drivedrivepics/camry.jpg" alt="1999 camry (mycar)">
           <h4>
             1999 Toyota Camry<br>
             (2023 - 140.000km)
@@ -265,12 +316,35 @@
       <div class="section2master">
         <div class="section2-1">
           <div class="section2-1content" style="grid-column: span 2;">
-            <img class="section2img" src="drivedrivepics/seatoskybc.jpg" alt="sea to sky gondola, squamish, bv">
+<!--             CLAUDE + W#SCHOOL SLIDESHOW1 -->
+    <div class="slideshow">
+    <div class="frame">
+      <div class="slide">
+        <img src="drivedrivepics/bcpics/squamish.jpg" alt="Sea To Sky Gondola">
+        <p class="slide-caption">Garibaldi Highlands, Squamish </p>
+      </div>
+      <div class="slide">
+        <img src="drivedrivepics/bcpics/victoria.jpeg" alt="The Butchart Garden">
+        <p class="slide-caption">The Butchart Garden, Victoria </p>
+      </div>
+      <div class="slide">
+        <img src="drivedrivepics/bcpics/agazzis.jpeg" alt="Harrison Tulip Field">
+        <p class="slide-caption">Harrison Tulip Festival, Agazzis</p>
+      </div>
+        <div class="slide">
+        <img src="drivedrivepics/bcpics/kelowna.jpeg" alt="Downtown Kelowna">
+        <p class="slide-caption"> Kelowna (my hometown)</p>
+      </div>
+      <button class="arrow prev" type="button" data-aria-label="Previous slide">❮</button>
+      <button class="arrow next" type="button" data-aria-label="Next slide">❯</button>
+    </div>
+  </div>
           </div>
           <div class="section2text">
             <h5>British Columbia</h5>
             <p>
-              Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie
+          BC has been my home province for 4 years and I can't rave it enough to others. If you're a fan of nature scenery, mountains, lakes, this is the place for you. You can go on hikes, sightseeing, visit beautful gardens, and so many more. For drivers, road between each city is amazingly breathtaking. If you're doing a road trip across BC, the highway sceneries here won't dissapoint you.
+         
             </p>
           </div>
         </div>
@@ -284,7 +358,24 @@
             </p>
           </div>
           <div class="section2-2content" style="grid-column: span 2;">
-            <img class="section2img" src="drivedrivepics/kingston.jpg" alt="locomotive head, kingston, on">
+              <div class="slideshow">
+    <div class="frame">
+      <div class="slide">
+        <img src="drivedrivepics/onpics/kingston.jpg" alt="Locomotive Head, Kingston">
+        <p class="slide-caption">Locomotive Head, Kingston</p>
+      </div>
+      <div class="slide">
+        <img src="drivedrivepics/onpics/niagara.jpeg" alt="Niagara Falls">
+        <p class="slide-caption">Niagara Falls</p>
+      </div>
+      <div class="slide">
+        <img src="drivedrivepics/onpics/toronto.jpeg" alt="Toronto">
+        <p class="slide-caption">View from CN Tower, Toronto</p>
+      </div>
+      <button class="arrow prev" type="button" data-aria-label="Previous slide">❮</button>
+      <button class="arrow next" type="button" data-aria-label="Next slide">❯</button>
+    </div>
+  </div>
           </div>
         </div>
 
@@ -314,7 +405,7 @@
 
         <div class="section2-1">
           <div class="section2-1content" style="grid-column: span 2;">
-            <img class="section2img" src="drivedrivepics/newyork.jpg" alt="statue of liberty, ny">
+            <img class="section2img" src="drivedrivepics/newyork.jpeg" alt="statue of liberty, ny">
           </div>
           <div class="section2text">
             <h5>
@@ -326,5 +417,22 @@
       </div>
     </div>
 
+    <!-- ===== CLAUDE - COPY THIS SCRIPT ONCE, at the end of <body> ===== -->
+<script>
+  document.querySelectorAll('.slideshow').forEach(show => {
+    const slides = show.querySelectorAll('.slide');
+    let index = 0;                                   // each slideshow has its own index
+
+    function go(n) {
+      index = (n + slides.length) % slides.length;   // wraps at both ends
+      slides.forEach((s, i) => s.classList.toggle('active', i === index));
+    }
+
+    show.querySelector('.prev').addEventListener('click', () => go(index - 1));
+    show.querySelector('.next').addEventListener('click', () => go(index + 1));
+
+    go(0);
+  });
+</script>
   </body>
 </html>
