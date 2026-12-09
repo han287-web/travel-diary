@@ -35,7 +35,6 @@
         font-family: "Balsamiq Sans", sans-serif;
         font-size: 1.5em;
         font-weight: 700;
-/*         color: black; */
       }
 
       h5 {
@@ -50,10 +49,10 @@
         font-family: "Balsamiq Sans", sans-serif;
         font-size: 1em;
         line-height: 1.2em;
-        
+
       }
 
-     ul li {
+      ul li {
         font-family: "Gorditas", serif;
         font-size: 1.5em;
         color: #ffe6bd;
@@ -96,8 +95,8 @@
         align-items: center;
         text-align: center;
       }
-      
-       .leFooter {
+
+      .leFooter {
         padding: 0 200px;
         background-color: #2D1A04;
         display: grid;
@@ -107,13 +106,13 @@
         justify-content: space-between;
       }
 
-      .leHead ul, .leFooter ul {
+      .leHead ul,
+      .leFooter ul {
         display: flex;
         justify-content: center;
         list-style: none;
         gap: 80px;
         padding: 0;
-        /* from w3school */
       }
 
       .titlepage {
@@ -123,7 +122,6 @@
         align-content: center;
         justify-content: center;
         background-color: #f9d2a9;
-        /*      background-color: blue; */
         color: #432505;
       }
 
@@ -136,14 +134,18 @@
 
       .section1content {
         display: grid;
+        align-content: center;
+        width: 100%;
         grid-template-columns: 1fr 1fr 1fr;
         padding: 20px 160px;
         background-color: #c69c6d;
         color: #432505;
+        box-sizing: border-box;
       }
 
       .section1car {
-        margin: 10px 40px;
+        margin: 10px 20px;
+        gap: 20px;
       }
 
       .section1car img {
@@ -155,6 +157,7 @@
         /*w3dschool*/
         object-fit: cover;
       }
+
       .section1car h4 {
         margin: 30px 0 10px;
       }
@@ -181,12 +184,15 @@
       .section2-2,
       .section2-3 {
         display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        /*         grid-template-columns: repeat(3, minmax(0, 1fr)); */
+        grid-template-columns: 1fr 1fr 1fr;
         /* truly equal columns */
         gap: 20px;
       }
-      .section2-1 p, .section2-2 p {
-       text-align: left;
+
+      .section2-1 p,
+      .section2-2 p {
+        text-align: left;
       }
 
       .section2text {
@@ -200,57 +206,95 @@
         background-color: #432505;
       }
 
-      .section2-3content p,
-      .section2-3content h5 {
-        padding: 20px 20px;
+      .section2-3content {
+        display: flex;
+        flex-direction: column;
+        /* image, heading and paragraphs stack vertically */
+      }
+
+      .section2-3content h5,
+      .section2-3content p {
+        padding: 5px 20px;
+      }
+
+      .section2-3content p:last-child {
+        margin-top: auto;
+        margin-bottom: 30px;
       }
       
-/*       CLAUDE + W3SCHOOL SLIDESHOW IMAGE */
-  .slideshow { width: 100%; }
+/* Code copied from: https://www.w3schools.com/howto/howto_js_slideshow.asp 
+Author: W3Schools
+Name: How To - Slideshow
+Description: an image slideshow that a user can manually click through, with image descriptor changes per image
+Date retrieved: 5/12/2026
+NOTE: Claude was used to modify the copied code so that CSS applies to more than 1 slideshow at different locations in the page */
 
-  .slideshow .frame { position: relative; }   /* anchors the arrows */
+      .slideshow {
+        width: 100%;
+      }
 
-  .slideshow .slide { display: none; }
-  .slideshow .slide.active {
-    display: block;
-    animation: slidefade 0.8s;
-  }
+      .slideshow .frame {
+        position: relative;
+      }
 
-  .slideshow .slide img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;           /* crops instead of squashing */
-    border: 15px solid #432505;
-    box-sizing: border-box;
-  }
+      /* anchors the arrows */
 
-  .slideshow .slide-caption {
-    position: absolute;
-    left: 15px; right: 15px; bottom: -3px;   /* sits inside the border */
-    padding: 10px 16px;
-    color: #ffe6bd;
-    background: rgba(0, 0, 0, 0.65);
-    text-align: center;
-  }
+      .slideshow .slide {
+        display: none;
+      }
 
-  .slideshow .arrow {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    padding: 16px;
-    border: 0;
-    background: transparent;
-    color: #ffe6bd;
-    font-size: 20px;
-    font-weight: bold;
-    cursor: pointer;
-    user-select: none;
-    transition: background 0.3s;
-  }
-  .slideshow .prev { left: 15px; }
-  .slideshow .next { right: 15px; }
-  .slideshow .arrow:hover { background: rgba(0, 0, 0, 0.8); }
+      .slideshow .slide.active {
+        display: block;
+        animation: slidefade 0.8s;
+      }
+
+      .slideshow .slide img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        border: 15px solid #432505;
+        box-sizing: border-box;
+      }
+
+      .slideshow .slide-caption {
+        position: absolute;
+        left: 15px;
+        right: 15px;
+        bottom: -3px;
+        /* sits inside the border */
+        padding: 10px 16px;
+        color: #ffe6bd;
+        background: rgba(0, 0, 0, 0.65);
+        text-align: center;
+      }
+
+      .slideshow .arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        padding: 16px;
+        border: 0;
+        background: transparent;
+        color: #ffe6bd;
+        font-size: 20px;
+        font-weight: bold;
+        cursor: pointer;
+        user-select: none;
+        transition: background 0.3s;
+      }
+
+      .slideshow .prev {
+        left: 15px;
+      }
+
+      .slideshow .next {
+        right: 15px;
+      }
+
+      .slideshow .arrow:hover {
+        background: rgba(0, 0, 0, 0.8);
+      }
     </style>
   </head>
 
@@ -288,69 +332,69 @@
     <div class="subhead">
       <h2>Drive Buddies</h2>
     </div>
-    
-      <div class="section1content">
-        <div class="section1car">
-          <img src="drivedrivepics/nissan.png" alt="placeholder for murano">
-          <h4>
-            2012 Nissan Murano<br>
-            (2019 - 230.000km)
-          </h4>
-        </div>
-        <div class="section1car">
-          <img src="drivedrivepics/camry.jpeg" alt="1999 camry (mycar)">
-          <h4>
-            1999 Toyota Camry<br>
-            (2023 - 140.000km)
-          </h4>
-        </div>
-        <div class="section1car">
-          <img src="drivedrivepics/lexus.png" alt="placeholder for r350">
-          <h4>
-            2014 Lexus R350<br>
-            (2020 - 200.000km)
-          </h4>
-        </div>
-        
+
+    <div class="section1content">
+
+      <div class="section1car">
+        <img src="drivedrivepics/nissan.png" alt="placeholder for murano">
+        <h4>
+          2012 Nissan Murano<br>
+          (2019 - 230.000km)
+        </h4>
       </div>
+      <div class="section1car">
+        <img src="drivedrivepics/camry.jpeg" alt="1999 camry (mycar)">
+        <h4>
+          1999 Toyota Camry<br>
+          (2023 - 140.000km)
+        </h4>
+      </div>
+      <div class="section1car">
+        <img src="drivedrivepics/lexus.png" alt="placeholder for r350">
+        <h4>
+          2014 Lexus R350<br>
+          (2020 - 200.000km)
+        </h4>
+      </div>
+    </div>
 
     <div class="subhead">
       <h2>Canada &amp; USA Checkpoints</h2>
     </div>
 
-<!--     <div class="bg" style="background-color: #c69c6d;"> -->
-       <div class="bg">
+    <!--     <div class="bg" style="background-color: #c69c6d;"> -->
+    <div class="bg">
       <div class="section2master">
         <div class="section2-1">
           <div class="section2-1content" style="grid-column: span 2;">
-<!--             CLAUDE + W#SCHOOL SLIDESHOW1 -->
-    <div class="slideshow">
-    <div class="frame">
-        <div class="slide">
-        <img src="drivedrivepics/bcpics/kelowna.jpeg" alt="Downtown Kelowna">
-        <p class="slide-caption"> Kelowna (my hometown)</p>
-      </div>
-      <div class="slide">
-        <img src="drivedrivepics/bcpics/squamish.jpeg" alt="Garbaldi Highlands">
-        <p class="slide-caption">Garibaldi Highlands, Squamish </p>
-      </div>
-      <div class="slide">
-        <img src="drivedrivepics/bcpics/victoria.jpeg" alt="The Butchart Garden">
-        <p class="slide-caption">The Butchart Garden, Victoria </p>
-      </div>
-      <div class="slide">
-        <img src="drivedrivepics/bcpics/agazzis.jpeg" alt="Harrison Tulip Field">
-        <p class="slide-caption">Harrison Tulip Festival, Agazzis</p>
-      </div>
-      <button class="arrow prev" type="button" data-aria-label="Previous slide">❮</button>
-      <button class="arrow next" type="button" data-aria-label="Next slide">❯</button>
-    </div>
-  </div>
+            <!--             CLAUDE + W#SCHOOL SLIDESHOW1 -->
+            <div class="slideshow">
+              <div class="frame">
+                <div class="slide">
+                  <img src="drivedrivepics/bcpics/kelowna.jpeg" alt="Downtown Kelowna">
+                  <p class="slide-caption"> Kelowna (my hometown)</p>
+                </div>
+                <div class="slide">
+                  <img src="drivedrivepics/bcpics/squamish.jpeg" alt="Garbaldi Highlands">
+                  <p class="slide-caption">Garibaldi Highlands, Squamish </p>
+                </div>
+                <div class="slide">
+                  <img src="drivedrivepics/bcpics/victoria.jpeg" alt="The Butchart Garden">
+                  <p class="slide-caption">The Butchart Garden, Victoria </p>
+                </div>
+                <div class="slide">
+                  <img src="drivedrivepics/bcpics/agazzis.jpeg" alt="Harrison Tulip Field">
+                  <p class="slide-caption">Harrison Tulip Festival, Agazzis</p>
+                </div>
+                <button class="arrow prev" type="button" data-aria-label="Previous slide">❮</button>
+                <button class="arrow next" type="button" data-aria-label="Next slide">❯</button>
+              </div>
+            </div>
           </div>
           <div class="section2text">
             <h5>British Columbia</h5>
             <p>
-          BC has been my home province for 4 years and I can't rave it enough to others. If you're a fan of nature scenery, mountains, lakes, this is the place for you. You can go on hikes, sightseeing, visit beautful gardens, and so many more. If you're planning on doing a road trip across BC, the highway sceneries here won't dissapoint you. <br><br>
+              BC has been my home province for 4 years and I can't rave it enough to others. If you're a fan of nature scenery, mountains, lakes, this is the place for you. You can go on hikes, sightseeing, visit beautful gardens, and so many more. If you're planning on doing a road trip across BC, the highway sceneries here won't dissapoint you. <br><br>
               Visited: 90% of Southern BC cities, Victoria, Squamish
             </p>
           </div>
@@ -366,24 +410,24 @@
             </p>
           </div>
           <div class="section2-2content" style="grid-column: span 2;">
-          <div class="slideshow">
-        <div class="frame">
-      <div class="slide">
-        <img src="drivedrivepics/onpics/toronto.jpeg" alt="Toronto">
-        <p class="slide-caption">View from CN Tower, Toronto</p>
-      </div>
-      <div class="slide">
-        <img src="drivedrivepics/onpics/kingston.jpeg" alt="Locomotive Head, Kingston">
-        <p class="slide-caption">Locomotive Head, Kingston</p>
-      </div>
-      <div class="slide">
-        <img src="drivedrivepics/onpics/niagara.jpeg" alt="Niagara Falls">
-        <p class="slide-caption">Niagara Falls (US Border side)</p>
-      </div>
-      <button class="arrow prev" type="button" data-aria-label="Previous slide">❮</button>
-      <button class="arrow next" type="button" data-aria-label="Next slide">❯</button>
-    </div>
-  </div>
+            <div class="slideshow">
+              <div class="frame">
+                <div class="slide">
+                  <img src="drivedrivepics/onpics/toronto.jpeg" alt="Toronto">
+                  <p class="slide-caption">View from CN Tower, Toronto</p>
+                </div>
+                <div class="slide">
+                  <img src="drivedrivepics/onpics/kingston.jpeg" alt="Locomotive Head, Kingston">
+                  <p class="slide-caption">Locomotive Head, Kingston</p>
+                </div>
+                <div class="slide">
+                  <img src="drivedrivepics/onpics/niagara.jpeg" alt="Niagara Falls">
+                  <p class="slide-caption">Niagara Falls (US Border side)</p>
+                </div>
+                <button class="arrow prev" type="button" data-aria-label="Previous slide">❮</button>
+                <button class="arrow next" type="button" data-aria-label="Next slide">❯</button>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -392,15 +436,15 @@
             <img class="section2img" style="aspect-ratio: 1/1" src="drivedrivepics/sask.jpg" alt="highway 6 at fort qu'appelle, sk">
             <h5>Saskatchewan</h5>
             <p>
-             I lived in Regina, SK for 2 years back during Covid. People weren't exaggerating about Saskatchewan's flatness - you can see almost 10km down the skyline! SK is less attractive in terms of tourism due to its slow pacing, but I'd say it's worth driving on Highway 1 through the province at least once. Take in the true vibe of static flatness. <br><br>
-              Visited: Regina, Saskatoon, Moose Jaw, Swift Current, Yorkton
-            </p>
+              I lived in Regina for 2 years back during Covid. People weren't exaggerating about Saskatchewan's flatness - you can see almost 10km down the skyline. SK is less attractive in terms of tourism due to its slow pacing, but I'd say it's worth driving on Highway 1 through the province at least once. This land flatness is Prairies-exclusive!</p>
+            <p> Visited: Regina, Saskatoon, Moose Jaw, Swift Current, Yorkton</p>
           </div>
           <div class="section2-3content">
             <img class="section2img" style="aspect-ratio: 1/1" src="drivedrivepics/montreal.jpg" alt="notredame basillica, montreal, qb">
             <h5>Quebec</h5>
             <p>
-             Quebec is an older province, it has this dark academia, old-school vibe in both its people and architecture. Montreal was very beautiful and bustling with small pathway (reminds me of downtown San Francisco). However, be prepared to communicate in French. I remember having to navigate the road while using translator because all of the signs &amp detour info were in French! No English! <br><br>
+              Quebec has this dark academia, old-school vibe in both its people and architecture. Montreal was very beautiful and bustling with narrow roads and a mixture of buldings and nature. However, there is no Engish sinage at all. I remember having to navigate the road while using translator and it was a very frustrating experience.</p>
+            <p>
               Visited: Montreal
             </p>
           </div>
@@ -408,47 +452,46 @@
             <img class="section2img" style="aspect-ratio: 1/1" src="drivedrivepics/calgary.jpg" alt="calgary tower, calgary, ab">
             <h5>Alberta</h5>
             <p>
-            Alberta has two spectrum - busy cities and goregous national parks. Doing shopping sprees and eat out is a must in Calgary. AB has the lowest tax rate in the country (5-6%), and it's also multicultural so we've had lots of good food during our visit. Banff is a must-go attraction as well, but be aware of peak season because it gets REALLY chaotic up there.<br><br>
-              Visited: Calgary, Edmonton, Red Deer, Lethbridge, Banff
-            </p>
+              Alberta has two spectrum - busy cities and goregous national parks. Doing shopping sprees and eating out is a must in Calgary since AB has the lowest tax rate in the country. There were lots of nice dining places, especially KBBQ. Banff is a must-go attraction as well. It's goregous year-round, but be aware of closure due to extreme weather.</p>
+            <p>Visited: Calgary, Edmonton, Red Deer, Lethbridge, Banff</p>
           </div>
         </div>
 
         <div class="section2-1">
           <div class="section2-1content" style="grid-column: span 2;">
-          <div class="slideshow">
-        <div class="frame">
-      <div class="slide">
-         <img class="section2img" src="drivedrivepics/uspics/newyork.jpeg" alt="New York City">
-        <p class="slide-caption">Statue of Liberty, NY</p>
-      </div>
-      <div class="slide">
-        <img src="drivedrivepics/uspics/lasvegas.jpeg" alt="Las Vegas">
-        <p class="slide-caption">Downtown Las Vegas, NV</p>
-      </div>
-      <div class="slide">
-        <img src="drivedrivepics/uspics/la.jpeg" alt="Orange County">
-        <p class="slide-caption">Orange County, CA</p>
-      </div>
-          <div class="slide">
-        <img src="drivedrivepics/uspics/keywest.jpeg" alt="Key West">
-        <p class="slide-caption">Key West Beach, FL</p>
-      </div>
-          <div class="slide">
-        <img src="drivedrivepics/uspics/washingtondc.jpeg" alt="Washington DC">
-        <p class="slide-caption">Capitol Building, Washington</p>
-      </div>
-      <button class="arrow prev" type="button" data-aria-label="Previous slide">❮</button>
-      <button class="arrow next" type="button" data-aria-label="Next slide">❯</button>
-      </div>
-      </div>
+            <div class="slideshow">
+              <div class="frame">
+                <div class="slide">
+                  <img class="section2img" src="drivedrivepics/uspics/newyork.jpeg" alt="New York City">
+                  <p class="slide-caption">Statue of Liberty, NY</p>
+                </div>
+                <div class="slide">
+                  <img src="drivedrivepics/uspics/lasvegas.jpeg" alt="Las Vegas">
+                  <p class="slide-caption">Downtown Las Vegas, NV</p>
+                </div>
+                <div class="slide">
+                  <img src="drivedrivepics/uspics/la.jpeg" alt="Orange County">
+                  <p class="slide-caption">Orange County, CA</p>
+                </div>
+                <div class="slide">
+                  <img src="drivedrivepics/uspics/keywest.jpeg" alt="Key West">
+                  <p class="slide-caption">Key West Beach, FL</p>
+                </div>
+                <div class="slide">
+                  <img src="drivedrivepics/uspics/washingtondc.jpeg" alt="Washington DC">
+                  <p class="slide-caption">Capitol Building, Washington</p>
+                </div>
+                <button class="arrow prev" type="button" data-aria-label="Previous slide">❮</button>
+                <button class="arrow next" type="button" data-aria-label="Next slide">❯</button>
+              </div>
+            </div>
           </div>
           <div class="section2text">
             <h5>
               US States
             </h5>
             <p>
-              We've driven through the entire West Coast and East Coast (up to NY). In general, the U.S has much more attraction and their highways are top notch, but the pacing is much faster than Canada. The driving style can get very chaotic, imagine Highway 401 but triple that chaoticness. Sceneries can vary between states, but most are metropolitan-centric.<br><br>
+              We've driven through the entire West Coast and East Coast (up to NY). In general, the U.S has much more attraction and their highways are top notch, but the pacing is much faster than Canada. The driving style can get very chaotic, imagine Highway 401 but triple it up. Sceneries can vary between states, but most are metropolitan-centric.<br><br>
               Visited: Seattle, Los Angeles, New York City, Tampa, Key West, Washington DC
             </p>
           </div>
@@ -460,36 +503,36 @@
         <nav>
           <ul>
             <li> <a href="home.html"> Home </a></li>
-<!--             <li> <a href="drivedrive.html"> Drivedrive </a></li> -->
+            <!--             <li> <a href="drivedrive.html"> Drivedrive </a></li> -->
             <li> <a href="nomnom.html"> Nomnom </a></li>
             <li> <a href="jammings.html"> Jammings </a></li>
           </ul>
         </nav>
       </div>
-    <div>
+      <div>
         <h4>
-         ⇢ <a href="mailto:h226nguy@uwaterloo.ca" style="color: #f1993b;">Suggestions for my next trip?</a>
-       </h4>
+          ⇢ <a href="mailto:h226nguy@uwaterloo.ca" style="color: #f1993b;">Suggestions for my next trip?</a>
+        </h4>
       </div>
-       
+
     </div>
 
     <!-- ===== CLAUDE - COPY THIS SCRIPT ONCE, at the end of <body> ===== -->
-<script>
-  document.querySelectorAll('.slideshow').forEach(show => {
-    const slides = show.querySelectorAll('.slide');
-    let index = 0;                                   // each slideshow has its own index
+    <script>
+      document.querySelectorAll('.slideshow').forEach(show => {
+        const slides = show.querySelectorAll('.slide');
+        let index = 0; // each slideshow has its own index
 
-    function go(n) {
-      index = (n + slides.length) % slides.length;   // wraps at both ends
-      slides.forEach((s, i) => s.classList.toggle('active', i === index));
-    }
+        function go (n) {
+          index = (n + slides.length) % slides.length; // wraps at both ends
+          slides.forEach((s, i) => s.classList.toggle('active', i === index));
+        }
 
-    show.querySelector('.prev').addEventListener('click', () => go(index - 1));
-    show.querySelector('.next').addEventListener('click', () => go(index + 1));
+        show.querySelector('.prev').addEventListener('click', () => go(index - 1));
+        show.querySelector('.next').addEventListener('click', () => go(index + 1));
 
-    go(0);
-  });
-</script>
+        go(0);
+      });
+    </script>
   </body>
 </html>

@@ -34,7 +34,7 @@
         font-family: "Balsamiq Sans", sans-serif;
         font-size: 1.5em;
         font-weight: 700;
-/*         color: #f1993b; */
+        /*         color: #f1993b; */
       }
 
       h5 {
@@ -66,7 +66,7 @@
         text-decoration: underline wavy;
         /*w3school*/
       }
-      
+
       body {
         text-align: center;
         margin: 0 auto;
@@ -93,8 +93,8 @@
         align-items: center;
         text-align: center;
       }
-      
-       .leFooter {
+
+      .leFooter {
         padding: 0 200px;
         background-color: #2D1A04;
         display: grid;
@@ -104,7 +104,8 @@
         justify-content: space-between;
       }
 
-      .leHead ul, .leFooter ul {
+      .leHead ul,
+      .leFooter ul {
         display: flex;
         justify-content: center;
         list-style: none;
@@ -112,7 +113,6 @@
         padding: 0;
         /* from w3school */
       }
-      
 
       .section1content {
         background-color: #ffe6bd;
@@ -122,42 +122,43 @@
         border: 10px solid #432505;
         overflow: hidden;
         position: relative;
-        z-index: 2;
       }
 
       .section1content img {
         width: 100%;
         height: auto;
       }
-      
-      .section1content h1, .section1content h4 {
+
+      .section1content h1,
+      .section1content h4 {
         color: #432505;
-        padding: 30px 100px;
+        padding: 20px 0;
+      }
+      
+      .section1content h1 {
+        background-color: #ffffff60;
+        margin: 30px 200px 0;
+        border-radius: 30px;
+      }
+      
+      .section1content h4 {
+        margin-top: auto;
+        margin-bottom: 10px;
       }
 
-      .section1content:last-child {
-        justify-content: bottom;
-      }
-      /*     title float anim */
+      /* car float animation */
       .txt-float {
         display: inline-block;
         animation: txt-float-bob 3s ease-in-out infinite;
       }
 
       @keyframes txt-float-bob {
-
         0%,
-        100% {
-          transform: translateY(0);
-        }
-
-        50% {
-          transform: translateY(-0.3em);
-        }
+        100% {transform: translateY(0);}
+        50% {transform: translateY(-0.3em);}
       }
 
       @media (prefers-reduced-motion: reduce) {
-
         .txt-float,
         .txt-float *,
         .txt-float::before,
@@ -170,29 +171,26 @@
         }
       }
 
-      /*       section 1 strip animation sauce from insta */
+      /*  section 1 strip animation sauce from insta */
 
       .section2content {
-        margin: 80px 20px 20px;
+        margin: 80px 20px 30px;
         display: grid;
         grid-template-columns: 2fr 1fr;
         text-align: left;
         align-content: start;
         /* rows only take the height they need */
         gap: 20px;
-        /* also fixes the boxes touching each other */
       }
 
       .section2anim img {
         width: 100%;
-        height: 100%;
         border-radius: 30px;
         border: 10px double #432505;
         display: block;
+        /*Claude template so images gets cropped instead of rezise to fit*/
         object-fit: cover;
-        /* crops slightly instead of squashing */
         box-sizing: border-box;
-        /* keeps the 5px border inside the 100% width */
       }
 
       .section2textbox {
@@ -200,24 +198,17 @@
         border-radius: 30px;
         padding: 10px 25px;
       }
+ 
+/* Code copied from: https://www.instagram.com/p/Df1_UFlHDTg/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA== 
+Author: Elaine Yu
+Name: Looping Background Animation
+Description: background image shifting at a constant pace and resetting horizontal position when the loop completes
+Date retrieved: 6/12/2026
+NOTE: only the loop strip implementation CSS was copied, the rest are from Claude Code */
 
-      .section2list {
-        margin: 10px 0;
-        background-color: blue;
-        border-radius: 30px;
-        padding: 10px 15px;
-      }
-      
-      .section2list p {
-        padding: 0;
-        margin: 0;
-      }
-      /*       claude code for animation */
       .panel {
-        position: relative;
-        /* the scene is positioned relative to this box */
-        overflow: hidden;
-        /* clips the scene to the rounded corners */
+        position: relative; /* the scene is positioned relative to this box */
+        overflow: hidden;/* clips the scene to the rounded corners */
         border-radius: 40px;
         min-height: 500px;
         background-color: #432505;
@@ -228,39 +219,32 @@
         inset: 0;
         z-index: 0;
         background-image: url('loop.png');
-        /* see the path note below */
         background-repeat: repeat-x;
-        background-size: 4200px auto;
-        /* image height = box height, width scales */
+        background-size: 4200px auto; /*loop strip is 4200px wide */     
         background-position: 0 bottom;
         animation: scroll-scene 45s linear infinite;
       }
-      
+
       .panel-car {
-  position: absolute;      /* positioned against .section1content, which already has position: relative */
-  z-index: 0;              /* above the scene (0), below the text (2) */
-  left: 10%;               /* horizontal spot */
-  bottom: 100px;            /* vertical spot: match this to the road in your loop image */
-  width: 20%;
-  height: auto;
-  pointer-events: none;    /* clicks pass through to your content */
-}
+        position: absolute;/* positioned against .section1content, which already has position: relative */
+        z-index: 0;/* above the scene (0), below the text (2) */
+        left: 10%;/* horizontal spot */
+        bottom: 100px;/* vertical spot: match this to the road in your loop image */
+        width: 20%;
+        height: auto;
+      }
 
       .panel-content {
         position: relative;
-        z-index: 2;
-        /* sits above the scene */
+        z-index: 2; /* sits above the scene */
         text-align: center;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
       }
       
-
-      @keyframes scroll-scene {
-        to {
-          background-position-x: -4200px;
-        }
-        /* must equal ONE tile's width, see below */
-      }
-      
+    /* reset the loop img position back to start after loop finishes */
+    @keyframes scroll-scene {to { background-position-x: -4200px;}}
       
     </style>
   </head>
@@ -295,13 +279,11 @@
         </div>
         <div class="panel-content">
           <h1>
-            Hammer's Travel Diary
+            Han's Travel Diary
           </h1>
-        </div>
-          <div class="panel-content">
-            <h4>
-            Travel history, food &amp drinks raves, music recs, you name it.<br>
-            Everything's here!!! Check it out!
+          <h4>
+            Visited places, food &amp drinks raves, music recs,<br>
+            all of my personal experiences in a website!
           </h4>
         </div>
       </div> <!-- end of sec 1 -->
@@ -311,13 +293,13 @@
           <img src="mememe2.jpeg" alt="me on USS Enterprise in San Diego, CA">
         </div>
         <div class="section2textbox">
-          <h3>Say CHEESE</h3>
+          <h3>Hello there!</h3>
           <p>
-            I’m Han, a 2nd year GBDA student at UWaterloo. I'm a sucker for travelling and sidequests. Most of my free time are dedicated for roaming around &amp check out new places no matter how big or small the distance is. I perfer to drive over public transportation/planes during vacation because there's so much more I can see along the way there too.  <br><br>
+            I’m Han, a 2nd year GBDA student at UWaterloo. I'm a sucker for travelling and sidequests. Most of my free time are dedicated for roaming around &amp check out new places no matter how big or small the distance is. I perfer to drive over public transportation/planes during vacation because there's so much more I can see along the way there too. <br><br>
             Being an out-of-province student, I believe in making the most of out my time, wherever I am.
           </p>
         </div> <!-- section 2 high textbox -->
-     
+
       </div> <!-- end of sec 2 -->
       <h2 style="color: #432505">
         You only live once. Go out and discover!
@@ -327,19 +309,19 @@
       <div>
         <nav>
           <ul>
-<!--             <li> <a href="home.html"> Home </a></li> -->
+            <!--             <li> <a href="home.html"> Home </a></li> -->
             <li> <a href="drivedrive.html"> Drivedrive </a></li>
             <li> <a href="nomnom.html"> Nomnom </a></li>
             <li> <a href="jammings.html#"> Jammings </a></li>
           </ul>
         </nav>
       </div>
-    <div>
+      <div>
         <h4>
-         ⇢ <a href="mailto:h226nguy@uwaterloo.ca" style="color: #f1993b;">Connect with me!</a>
-       </h4>
+          ⇢ <a href="mailto:h226nguy@uwaterloo.ca" style="color: #f1993b;">Connect with me!</a>
+        </h4>
       </div>
-       
+
     </div>
 
   </body>

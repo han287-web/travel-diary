@@ -6,7 +6,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Gorditas:wght@400;700&family=Poetsen+One&family=Spicy+Rice&display=swap" rel="stylesheet">
-    <!--     star rating from w3school -->
+    <!-- star rating from w3school -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
       h1,
@@ -165,31 +165,31 @@
         display: flex;
       }
 
+/* Code copied from: https://www.w3schools.com/howto/howto_css_star_rating.asp 
+Author: W3School
+Name: How To – Star Rating
+Description: a 5-star rating system that has a customizable color and amount of shaded stars
+Date retrieved: 6/12/2026
+NOTE: Claude was used to do .checkedhalf. */
+
       .checked {
         color: #5394e2;
       }
 
-      /*       claude */
       .checkedhalf {
         background: linear-gradient(90deg, #5394e2 50%, #432505 50%);
         -webkit-background-clip: text;
         background-clip: text;
         color: transparent;
-        /* lets the gradient show through */
       }
-
-      .starsl {
-        margin-left: auto;
-        /* absorbs all free space, so the stars sit at the right edge */
-      }
-
-      .starsr {
-        margin-right: auto;
-        /* absorbs all free space, so the stars sit at the right edge */
-      }
+      
+      /*push the star rating to the other end depending on container text align */
+      .starsl { margin-left: auto; }
+      .starsr { margin-right: auto;}
 
       .menulayoutimg {
         width: 60%;
+        /*make a circle container */
         aspect-ratio: 1/1;
         border-radius: 50%;
         background-color: #432505;
@@ -202,8 +202,7 @@
       .menulayoutimg img {
         width: 120%;
         height: auto;
-        transform: translate(-50%, -50%);
-        /* centers the image on the circle */
+        transform: translate(-50%, -50%);/* anchor the image in the center */
         position: absolute;
       }
     </style>
@@ -266,7 +265,7 @@
         </div>
 
         <div class="menulayoutimg">
-          <img src="awcpoy3.png" alt="placeholder" style="width: 95%">
+          <img src="nomnompics/aw.png" alt="placeholder" style="width: 95%">
         </div>
         <div class="menulayoutdesc" style="text-align: right;">
           <h5>
@@ -345,7 +344,7 @@
             </span>
           </h5>
           <p>
-          Tim Hortons is another Canada-only chain. Their menu is diverse with 50/50 on drinks &amp food items. I personally find the coffee here subpar and watery, so we don't stop here too often. Bang-in-the-buck value is quite good as the pricing is very low comparing to Starbucks. The wait time is very short so it's ideal when you're in a time-crunch drive, but other than that, I don't think Tims is worth it.<br><br>
+          Tim Hortons is also a Canada-only chain. Their menu is diverse with 50/50 on drinks &amp food items. I personally find the coffee here subpar and watery so we don't stop here too often. Bang-in-the-buck value is quite good as the pricing is low comparing to other drink-centric chains (Starbucks). The wait time is short too so it's ideal when you're in a time-crunch drive, but other than that, I don't recommend Tims if other options are available.<br><br>
           Go-to orders: Mocha Iced Capp, Iced Vanilla Latte
           </p>
         </div>
@@ -368,7 +367,7 @@
             Gas Station Stores
           </h5>
           <p>
-           This is the most convenient stop out of all 6. It has a good mix of food and drink, but I rarely get food here. The drink station can be hit-or-miss in terms of taste, but the price and conveniece balances it out. Coffee is oftenvery uncaffinated and watery, hot chocolate is alright, slushies are top-tier. This icy drink will wake you up right away, super ideal for night drives. You can also mix as many flavours as you want so you're pretty much getting a 2-in-1 drink deal.<br><br>
+           This is the most convenient stop out of all 6. It has a good mix of food and drink but I rarely get food here. The drink station can be hit-or-miss in terms of taste, but pricing and conveniece balance it out. Coffee is often very light and watery, hot chocolate is alright, slushies are top-tier. This icy drink will wake you up right away - super ideal for night drives. You can also mix as many flavours as you want so you're pretty much getting a 2-in-1 drink deal.<br><br>
             Go-to orders: Cherry + Coke Slushie, Blueberry Slushie, Bottled Sprite
           </p>
         </div>
@@ -381,7 +380,6 @@
           <ul>
             <li> <a href="home.html"> Home </a></li>
             <li> <a href="drivedrive.html"> Drivedrive </a></li>
-<!--             <li> <a href="nomnom.html"> Nomnom </a></li> -->
             <li> <a href="jammings.html"> Jammings </a></li>
           </ul>
         </nav>
